@@ -1052,13 +1052,25 @@ surface2
 	point.basepos.y,90
 	
 	animation0.interval,runonce
-	animation0.pattern0,alternativestart,(10,11)
+	animation0.pattern0,alternativestart,(100,101,102,103,104,105)
 	
-	animation10.interval,never
-	animation10.pattern0,replace,20000,0,0,0
+	animation100.interval,never
+	animation100.pattern0,replace,20000,0,0,0
 	
-	animation11.interval,never
-	animation11.pattern0,replace,20100,0,0,0
+	animation101.interval,never
+	animation101.pattern0,replace,20100,0,0,0
+	
+	animation102.interval,never
+	animation102.pattern0,replace,20200,0,0,0
+	
+	animation103.interval,never
+	animation103.pattern0,replace,20300,0,0,0
+	
+	animation104.interval,never
+	animation104.pattern0,replace,20400,0,0,0
+	
+	animation105.interval,never
+	animation105.pattern0,replace,20500,0,0,0
 }
 
 //Snowdrift variants with stages as dressups
@@ -1090,6 +1102,66 @@ surface20100
 	
 	animation20003.interval,bind
 	animation20003.pattern0,replace,20103,0,0,0
+}
+
+surface20200
+{
+	animation20000.interval,bind
+	animation20000.pattern0,replace,20200,0,0,0
+	
+	animation20001.interval,bind
+	animation20001.pattern0,replace,20201,0,0,0
+	
+	animation20002.interval,bind
+	animation20002.pattern0,replace,20202,0,0,0
+	
+	animation20003.interval,bind
+	animation20003.pattern0,replace,20203,0,0,0
+}
+
+surface20300
+{
+	animation20000.interval,bind
+	animation20000.pattern0,replace,20300,0,0,0
+	
+	animation20001.interval,bind
+	animation20001.pattern0,replace,20301,0,0,0
+	
+	animation20002.interval,bind
+	animation20002.pattern0,replace,20302,0,0,0
+	
+	animation20003.interval,bind
+	animation20003.pattern0,replace,20303,0,0,0
+}
+
+surface20400
+{
+	animation20000.interval,bind
+	animation20000.pattern0,replace,20400,0,0,0
+	
+	animation20001.interval,bind
+	animation20001.pattern0,replace,20401,0,0,0
+	
+	animation20002.interval,bind
+	animation20002.pattern0,replace,20402,0,0,0
+	
+	animation20003.interval,bind
+	animation20003.pattern0,replace,20403,0,0,0
+}
+
+surface20500
+{
+	animation20000.interval,bind
+	animation20000.pattern0,replace,20500,0,0,0
+	
+	animation20001.interval,bind
+	animation20001.pattern0,replace,20501,0,0,0
+	
+	animation20002.interval,bind
+	animation20002.pattern0,replace,20502,0,0,0
+	
+	animation20003.interval,bind
+	animation20003.pattern0,replace,20503,0,0,0
 }
 
 
