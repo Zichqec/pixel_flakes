@@ -1199,11 +1199,77 @@ surface4
 	element0,overlay,surface40000.png,0,0
 	
 	animation0.interval,runonce
-	animation0.pattern0,alternativestart,(10,11)
+	animation0.pattern0,alternativestart,(100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123)
 	
-	animation10.interval,never
-	animation10.pattern0,replace,40000,0,0,0
+	animation100.interval,never
+	animation100.pattern0,replace,40000,0,0,0
 	
-	animation11.interval,never
-	animation11.pattern0,replace,40100,0,0,0
+	animation101.interval,never
+	animation101.pattern0,replace,40100,0,0,0
+	
+	animation102.interval,never
+	animation102.pattern0,replace,40200,0,0,0
+	
+	animation103.interval,never
+	animation103.pattern0,replace,40300,0,0,0
+	
+	animation104.interval,never
+	animation104.pattern0,replace,40400,0,0,0
+	
+	animation105.interval,never
+	animation105.pattern0,replace,40500,0,0,0
+	
+	animation106.interval,never
+	animation106.pattern0,replace,40600,0,0,0
+	
+	animation107.interval,never
+	animation107.pattern0,replace,40700,0,0,0
+	
+	animation108.interval,never
+	animation108.pattern0,replace,40800,0,0,0
+	
+	animation109.interval,never
+	animation109.pattern0,replace,40900,0,0,0
+	
+	animation110.interval,never
+	animation110.pattern0,replace,41000,0,0,0
+	
+	animation111.interval,never
+	animation111.pattern0,replace,41100,0,0,0
+	
+	animation112.interval,never
+	animation112.pattern0,replace,41200,0,0,0
+	
+	animation113.interval,never
+	animation113.pattern0,replace,41300,0,0,0
+	
+	animation114.interval,never
+	animation114.pattern0,replace,41400,0,0,0
+	
+	animation115.interval,never
+	animation115.pattern0,replace,41500,0,0,0
+	
+	animation116.interval,never
+	animation116.pattern0,replace,41600,0,0,0
+	
+	animation117.interval,never
+	animation117.pattern0,replace,41700,0,0,0
+	
+	animation118.interval,never
+	animation118.pattern0,replace,41800,0,0,0
+	
+	animation119.interval,never
+	animation119.pattern0,replace,41900,0,0,0
+	
+	animation120.interval,never
+	animation120.pattern0,replace,42000,0,0,0
+	
+	animation121.interval,never
+	animation121.pattern0,replace,42100,0,0,0
+	
+	animation122.interval,never
+	animation122.pattern0,replace,42200,0,0,0
+	
+	animation123.interval,never
+	animation123.pattern0,replace,42300,0,0,0
 }
