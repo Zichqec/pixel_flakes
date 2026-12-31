@@ -1171,13 +1171,25 @@ surface3
 	element0,overlay,surface30000.png,0,0
 	
 	animation0.interval,runonce
-	animation0.pattern0,alternativestart,(10,11)
+	animation0.pattern0,alternativestart,(100,101,102,103,104,105)
 	
-	animation10.interval,never
-	animation10.pattern0,replace,30000,0,0,0
+	animation100.interval,never
+	animation100.pattern0,replace,30000,0,0,0
 	
-	animation11.interval,never
-	animation11.pattern0,replace,30100,0,0,0
+	animation101.interval,never
+	animation101.pattern0,replace,30100,0,0,0
+	
+	animation102.interval,never
+	animation102.pattern0,replace,30200,0,0,0
+	
+	animation103.interval,never
+	animation103.pattern0,replace,30300,0,0,0
+	
+	animation104.interval,never
+	animation104.pattern0,replace,30400,0,0,0
+	
+	animation105.interval,never
+	animation105.pattern0,replace,30500,0,0,0
 }
 
 
