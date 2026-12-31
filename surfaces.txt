@@ -23,436 +23,1025 @@ surface1
 	
 	animation0.interval,runonce
 	animation0.pattern0,overlay,-1,0-750,0,0
-	animation0.pattern1,alternativestart,(10,11,12)
+	animation0.pattern1,alternativestart,(100,101,102,103,104,105)
 	
-	animation10.interval,never
-	animation10.pattern0  ,overlay,10000,0 ,14,-1300,alpha,000
-	animation10.pattern1  ,overlay,10001,50,9 ,-1290,alpha,025
-	animation10.pattern2  ,overlay,10002,50,5 ,-1280,alpha,050
-	animation10.pattern3  ,overlay,10003,50,2 ,-1270,alpha,076
-	animation10.pattern4  ,overlay,10004,50,0 ,-1260,alpha,101
-	animation10.pattern5  ,overlay,10005,50,2 ,-1250,alpha,127
-	animation10.pattern6  ,overlay,10006,50,5 ,-1240,alpha,152
-	animation10.pattern7  ,overlay,10007,50,9 ,-1230,alpha,178
-	animation10.pattern8  ,overlay,10008,50,14,-1220,alpha,203
-	animation10.pattern9  ,overlay,10009,50,18,-1210,alpha,229
-	animation10.pattern10 ,overlay,10000,50,21,-1200,alpha,255
-	animation10.pattern11 ,overlay,10001,50,23,-1190
-	animation10.pattern12 ,overlay,10002,50,21,-1180
-	animation10.pattern13 ,overlay,10003,50,18,-1170
-	animation10.pattern14 ,overlay,10004,50,14,-1160
-	animation10.pattern15 ,overlay,10005,50,9 ,-1150
-	animation10.pattern16 ,overlay,10006,50,5 ,-1140
-	animation10.pattern17 ,overlay,10007,50,2 ,-1130
-	animation10.pattern18 ,overlay,10008,50,0 ,-1120
-	animation10.pattern19 ,overlay,10009,50,2 ,-1110
-	animation10.pattern20 ,overlay,10000,50,5 ,-1100
-	animation10.pattern21 ,overlay,10001,50,9 ,-1090
-	animation10.pattern22 ,overlay,10002,50,14,-1080
-	animation10.pattern23 ,overlay,10003,50,18,-1070
-	animation10.pattern24 ,overlay,10004,50,21,-1060
-	animation10.pattern25 ,overlay,10005,50,23,-1050
-	animation10.pattern26 ,overlay,10006,50,21,-1040
-	animation10.pattern27 ,overlay,10007,50,18,-1030
-	animation10.pattern28 ,overlay,10008,50,14,-1020
-	animation10.pattern29 ,overlay,10009,50,9 ,-1010
-	animation10.pattern30 ,overlay,10000,50,5 ,-1000
-	animation10.pattern31 ,overlay,10001,50,2 ,-990 
-	animation10.pattern32 ,overlay,10002,50,0 ,-980 
-	animation10.pattern33 ,overlay,10003,50,2 ,-970 
-	animation10.pattern34 ,overlay,10004,50,5 ,-960 
-	animation10.pattern35 ,overlay,10005,50,9 ,-950 
-	animation10.pattern36 ,overlay,10006,50,14,-940 
-	animation10.pattern37 ,overlay,10007,50,18,-930 
-	animation10.pattern38 ,overlay,10008,50,21,-920 
-	animation10.pattern39 ,overlay,10009,50,23,-910 
-	animation10.pattern40 ,overlay,10000,50,21,-900 
-	animation10.pattern41 ,overlay,10001,50,18,-890 
-	animation10.pattern42 ,overlay,10002,50,14,-880 
-	animation10.pattern43 ,overlay,10003,50,9 ,-870 
-	animation10.pattern44 ,overlay,10004,50,5 ,-860 
-	animation10.pattern45 ,overlay,10005,50,2 ,-850 
-	animation10.pattern46 ,overlay,10006,50,0 ,-840 
-	animation10.pattern47 ,overlay,10007,50,2 ,-830 
-	animation10.pattern48 ,overlay,10008,50,5 ,-820 
-	animation10.pattern49 ,overlay,10009,50,9 ,-810 
-	animation10.pattern50 ,overlay,10000,50,14,-800 
-	animation10.pattern51 ,overlay,10001,50,18,-790 
-	animation10.pattern52 ,overlay,10002,50,21,-780 
-	animation10.pattern53 ,overlay,10003,50,23,-770 
-	animation10.pattern54 ,overlay,10004,50,21,-760 
-	animation10.pattern55 ,overlay,10005,50,18,-750 
-	animation10.pattern56 ,overlay,10006,50,14,-740 
-	animation10.pattern57 ,overlay,10007,50,9 ,-730 
-	animation10.pattern58 ,overlay,10008,50,5 ,-720 
-	animation10.pattern59 ,overlay,10009,50,2 ,-710 
-	animation10.pattern60 ,overlay,10000,50,0 ,-700 
-	animation10.pattern61 ,overlay,10001,50,2 ,-690 
-	animation10.pattern62 ,overlay,10002,50,5 ,-680 
-	animation10.pattern63 ,overlay,10003,50,9 ,-670 
-	animation10.pattern64 ,overlay,10004,50,14,-660 
-	animation10.pattern65 ,overlay,10005,50,18,-650 
-	animation10.pattern66 ,overlay,10006,50,21,-640 
-	animation10.pattern67 ,overlay,10007,50,23,-630 
-	animation10.pattern68 ,overlay,10008,50,21,-620 
-	animation10.pattern69 ,overlay,10009,50,18,-610 
-	animation10.pattern70 ,overlay,10000,50,14,-600 
-	animation10.pattern71 ,overlay,10001,50,9 ,-590 
-	animation10.pattern72 ,overlay,10002,50,5 ,-580 
-	animation10.pattern73 ,overlay,10003,50,2 ,-570 
-	animation10.pattern74 ,overlay,10004,50,0 ,-560 
-	animation10.pattern75 ,overlay,10005,50,2 ,-550 
-	animation10.pattern76 ,overlay,10006,50,5 ,-540 
-	animation10.pattern77 ,overlay,10007,50,9 ,-530 
-	animation10.pattern78 ,overlay,10008,50,14,-520 
-	animation10.pattern79 ,overlay,10009,50,18,-510 
-	animation10.pattern80 ,overlay,10000,50,21,-500 
-	animation10.pattern81 ,overlay,10001,50,23,-490 
-	animation10.pattern82 ,overlay,10002,50,21,-480 
-	animation10.pattern83 ,overlay,10003,50,18,-470 
-	animation10.pattern84 ,overlay,10004,50,14,-460 
-	animation10.pattern85 ,overlay,10005,50,9 ,-450 
-	animation10.pattern86 ,overlay,10006,50,5 ,-440 
-	animation10.pattern87 ,overlay,10007,50,2 ,-430 
-	animation10.pattern88 ,overlay,10008,50,0 ,-420 
-	animation10.pattern89 ,overlay,10009,50,2 ,-410 
-	animation10.pattern90 ,overlay,10000,50,5 ,-400 
-	animation10.pattern91 ,overlay,10001,50,9 ,-390 
-	animation10.pattern92 ,overlay,10002,50,14,-380 
-	animation10.pattern93 ,overlay,10003,50,18,-370 
-	animation10.pattern94 ,overlay,10004,50,21,-360 
-	animation10.pattern95 ,overlay,10005,50,23,-350 
-	animation10.pattern96 ,overlay,10006,50,21,-340 
-	animation10.pattern97 ,overlay,10007,50,18,-330 
-	animation10.pattern98 ,overlay,10008,50,14,-320 
-	animation10.pattern99 ,overlay,10009,50,9 ,-310 
-	animation10.pattern100,overlay,10000,50,5 ,-300 
-	animation10.pattern101,overlay,10001,50,2 ,-290 
-	animation10.pattern102,overlay,10002,50,0 ,-280 
-	animation10.pattern103,overlay,10003,50,2 ,-270 
-	animation10.pattern104,overlay,10004,50,5 ,-260 
-	animation10.pattern105,overlay,10005,50,9 ,-250 
-	animation10.pattern106,overlay,10006,50,14,-240 
-	animation10.pattern107,overlay,10007,50,18,-230 
-	animation10.pattern108,overlay,10008,50,21,-220 
-	animation10.pattern109,overlay,10009,50,23,-210 
-	animation10.pattern110,overlay,10000,50,21,-200 
-	animation10.pattern111,overlay,10001,50,18,-190 
-	animation10.pattern112,overlay,10002,50,14,-180 
-	animation10.pattern113,overlay,10003,50,9 ,-170 
-	animation10.pattern114,overlay,10004,50,5 ,-160 
-	animation10.pattern115,overlay,10005,50,2 ,-150 
-	animation10.pattern116,overlay,10006,50,0 ,-140 
-	animation10.pattern117,overlay,10007,50,2 ,-130 
-	animation10.pattern118,overlay,10008,50,5 ,-120 
-	animation10.pattern119,overlay,10009,50,9 ,-110 
-	animation10.pattern120,overlay,10000,50,14,-100 
-	animation10.pattern121,overlay,10001,50,18,-90  
-	animation10.pattern122,overlay,10002,50,21,-80  
-	animation10.pattern123,overlay,10003,50,23,-70  
-	animation10.pattern124,overlay,10004,50,21,-60  
-	animation10.pattern125,overlay,10005,50,18,-50  
-	animation10.pattern126,overlay,10006,50,14,-40  
-	animation10.pattern127,overlay,10007,50,9 ,-30  
-	animation10.pattern128,overlay,10008,50,5 ,-20  
-	animation10.pattern129,overlay,10009,50,2 ,-10  
-	animation10.pattern130,overlay,10000,50,0 ,0,alpha,255
-	animation10.pattern131,overlay,10000,100,0,0,alpha,229
-	animation10.pattern132,overlay,10000,100,0,0,alpha,203
-	animation10.pattern133,overlay,10000,100,0,0,alpha,178
-	animation10.pattern134,overlay,10000,100,0,0,alpha,152
-	animation10.pattern135,overlay,10000,100,0,0,alpha,127
-	animation10.pattern136,overlay,10000,100,0,0,alpha,101
-	animation10.pattern137,overlay,10000,100,0,0,alpha,076
-	animation10.pattern138,overlay,10000,100,0,0,alpha,050
-	animation10.pattern139,overlay,10000,100,0,0,alpha,025
-	animation10.pattern140,overlay,-1,100,0,0
+	animation100.interval,never
+	animation100.pattern0  ,overlay,10001,0 ,14,-1300,alpha,000
+	animation100.pattern1  ,overlay,10002,50,9 ,-1290,alpha,025
+	animation100.pattern2  ,overlay,10003,50,5 ,-1280,alpha,050
+	animation100.pattern3  ,overlay,10004,50,2 ,-1270,alpha,076
+	animation100.pattern4  ,overlay,10005,50,0 ,-1260,alpha,101
+	animation100.pattern5  ,overlay,10006,50,2 ,-1250,alpha,127
+	animation100.pattern6  ,overlay,10007,50,5 ,-1240,alpha,152
+	animation100.pattern7  ,overlay,10008,50,9 ,-1230,alpha,178
+	animation100.pattern8  ,overlay,10009,50,14,-1220,alpha,203
+	animation100.pattern9  ,overlay,10000,50,18,-1210,alpha,229
+	animation100.pattern10 ,overlay,10001,50,21,-1200,alpha,255
+	animation100.pattern11 ,overlay,10002,50,23,-1190
+	animation100.pattern12 ,overlay,10003,50,21,-1180
+	animation100.pattern13 ,overlay,10004,50,18,-1170
+	animation100.pattern14 ,overlay,10005,50,14,-1160
+	animation100.pattern15 ,overlay,10006,50,9 ,-1150
+	animation100.pattern16 ,overlay,10007,50,5 ,-1140
+	animation100.pattern17 ,overlay,10008,50,2 ,-1130
+	animation100.pattern18 ,overlay,10009,50,0 ,-1120
+	animation100.pattern19 ,overlay,10000,50,2 ,-1110
+	animation100.pattern20 ,overlay,10001,50,5 ,-1100
+	animation100.pattern21 ,overlay,10002,50,9 ,-1090
+	animation100.pattern22 ,overlay,10003,50,14,-1080
+	animation100.pattern23 ,overlay,10004,50,18,-1070
+	animation100.pattern24 ,overlay,10005,50,21,-1060
+	animation100.pattern25 ,overlay,10006,50,23,-1050
+	animation100.pattern26 ,overlay,10007,50,21,-1040
+	animation100.pattern27 ,overlay,10008,50,18,-1030
+	animation100.pattern28 ,overlay,10009,50,14,-1020
+	animation100.pattern29 ,overlay,10000,50,9 ,-1010
+	animation100.pattern30 ,overlay,10001,50,5 ,-1000
+	animation100.pattern31 ,overlay,10002,50,2 ,-990 
+	animation100.pattern32 ,overlay,10003,50,0 ,-980 
+	animation100.pattern33 ,overlay,10004,50,2 ,-970 
+	animation100.pattern34 ,overlay,10005,50,5 ,-960 
+	animation100.pattern35 ,overlay,10006,50,9 ,-950 
+	animation100.pattern36 ,overlay,10007,50,14,-940 
+	animation100.pattern37 ,overlay,10008,50,18,-930 
+	animation100.pattern38 ,overlay,10009,50,21,-920 
+	animation100.pattern39 ,overlay,10000,50,23,-910 
+	animation100.pattern40 ,overlay,10001,50,21,-900 
+	animation100.pattern41 ,overlay,10002,50,18,-890 
+	animation100.pattern42 ,overlay,10003,50,14,-880 
+	animation100.pattern43 ,overlay,10004,50,9 ,-870 
+	animation100.pattern44 ,overlay,10005,50,5 ,-860 
+	animation100.pattern45 ,overlay,10006,50,2 ,-850 
+	animation100.pattern46 ,overlay,10007,50,0 ,-840 
+	animation100.pattern47 ,overlay,10008,50,2 ,-830 
+	animation100.pattern48 ,overlay,10009,50,5 ,-820 
+	animation100.pattern49 ,overlay,10000,50,9 ,-810 
+	animation100.pattern50 ,overlay,10001,50,14,-800 
+	animation100.pattern51 ,overlay,10002,50,18,-790 
+	animation100.pattern52 ,overlay,10003,50,21,-780 
+	animation100.pattern53 ,overlay,10004,50,23,-770 
+	animation100.pattern54 ,overlay,10005,50,21,-760 
+	animation100.pattern55 ,overlay,10006,50,18,-750 
+	animation100.pattern56 ,overlay,10007,50,14,-740 
+	animation100.pattern57 ,overlay,10008,50,9 ,-730 
+	animation100.pattern58 ,overlay,10009,50,5 ,-720 
+	animation100.pattern59 ,overlay,10000,50,2 ,-710 
+	animation100.pattern60 ,overlay,10001,50,0 ,-700 
+	animation100.pattern61 ,overlay,10002,50,2 ,-690 
+	animation100.pattern62 ,overlay,10003,50,5 ,-680 
+	animation100.pattern63 ,overlay,10004,50,9 ,-670 
+	animation100.pattern64 ,overlay,10005,50,14,-660 
+	animation100.pattern65 ,overlay,10006,50,18,-650 
+	animation100.pattern66 ,overlay,10007,50,21,-640 
+	animation100.pattern67 ,overlay,10008,50,23,-630 
+	animation100.pattern68 ,overlay,10009,50,21,-620 
+	animation100.pattern69 ,overlay,10000,50,18,-610 
+	animation100.pattern70 ,overlay,10001,50,14,-600 
+	animation100.pattern71 ,overlay,10002,50,9 ,-590 
+	animation100.pattern72 ,overlay,10003,50,5 ,-580 
+	animation100.pattern73 ,overlay,10004,50,2 ,-570 
+	animation100.pattern74 ,overlay,10005,50,0 ,-560 
+	animation100.pattern75 ,overlay,10006,50,2 ,-550 
+	animation100.pattern76 ,overlay,10007,50,5 ,-540 
+	animation100.pattern77 ,overlay,10008,50,9 ,-530 
+	animation100.pattern78 ,overlay,10009,50,14,-520 
+	animation100.pattern79 ,overlay,10000,50,18,-510 
+	animation100.pattern80 ,overlay,10001,50,21,-500 
+	animation100.pattern81 ,overlay,10002,50,23,-490 
+	animation100.pattern82 ,overlay,10003,50,21,-480 
+	animation100.pattern83 ,overlay,10004,50,18,-470 
+	animation100.pattern84 ,overlay,10005,50,14,-460 
+	animation100.pattern85 ,overlay,10006,50,9 ,-450 
+	animation100.pattern86 ,overlay,10007,50,5 ,-440 
+	animation100.pattern87 ,overlay,10008,50,2 ,-430 
+	animation100.pattern88 ,overlay,10009,50,0 ,-420 
+	animation100.pattern89 ,overlay,10000,50,2 ,-410 
+	animation100.pattern90 ,overlay,10001,50,5 ,-400 
+	animation100.pattern91 ,overlay,10002,50,9 ,-390 
+	animation100.pattern92 ,overlay,10003,50,14,-380 
+	animation100.pattern93 ,overlay,10004,50,18,-370 
+	animation100.pattern94 ,overlay,10005,50,21,-360 
+	animation100.pattern95 ,overlay,10006,50,23,-350 
+	animation100.pattern96 ,overlay,10007,50,21,-340 
+	animation100.pattern97 ,overlay,10008,50,18,-330 
+	animation100.pattern98 ,overlay,10009,50,14,-320 
+	animation100.pattern99 ,overlay,10000,50,9 ,-310 
+	animation100.pattern100,overlay,10001,50,5 ,-300 
+	animation100.pattern101,overlay,10002,50,2 ,-290 
+	animation100.pattern102,overlay,10003,50,0 ,-280 
+	animation100.pattern103,overlay,10004,50,2 ,-270 
+	animation100.pattern104,overlay,10005,50,5 ,-260 
+	animation100.pattern105,overlay,10006,50,9 ,-250 
+	animation100.pattern106,overlay,10007,50,14,-240 
+	animation100.pattern107,overlay,10008,50,18,-230 
+	animation100.pattern108,overlay,10009,50,21,-220 
+	animation100.pattern109,overlay,10000,50,23,-210 
+	animation100.pattern110,overlay,10001,50,21,-200 
+	animation100.pattern111,overlay,10002,50,18,-190 
+	animation100.pattern112,overlay,10003,50,14,-180 
+	animation100.pattern113,overlay,10004,50,9 ,-170 
+	animation100.pattern114,overlay,10005,50,5 ,-160 
+	animation100.pattern115,overlay,10006,50,2 ,-150 
+	animation100.pattern116,overlay,10007,50,0 ,-140 
+	animation100.pattern117,overlay,10008,50,2 ,-130 
+	animation100.pattern118,overlay,10009,50,5 ,-120 
+	animation100.pattern119,overlay,10000,50,9 ,-110 
+	animation100.pattern120,overlay,10001,50,14,-100 
+	animation100.pattern121,overlay,10002,50,18,-90  
+	animation100.pattern122,overlay,10003,50,21,-80  
+	animation100.pattern123,overlay,10004,50,23,-70  
+	animation100.pattern124,overlay,10005,50,21,-60  
+	animation100.pattern125,overlay,10006,50,18,-50  
+	animation100.pattern126,overlay,10007,50,14,-40  
+	animation100.pattern127,overlay,10008,50,9 ,-30  
+	animation100.pattern128,overlay,10009,50,5 ,-20  
+	animation100.pattern129,overlay,10000,50,2 ,-10  
+	animation100.pattern130,overlay,10001,50,0 ,0,alpha,255
+	animation100.pattern131,overlay,10001,100,0,0,alpha,229
+	animation100.pattern132,overlay,10001,100,0,0,alpha,203
+	animation100.pattern133,overlay,10001,100,0,0,alpha,178
+	animation100.pattern134,overlay,10001,100,0,0,alpha,152
+	animation100.pattern135,overlay,10001,100,0,0,alpha,127
+	animation100.pattern136,overlay,10001,100,0,0,alpha,101
+	animation100.pattern137,overlay,10001,100,0,0,alpha,076
+	animation100.pattern138,overlay,10001,100,0,0,alpha,050
+	animation100.pattern139,overlay,10001,100,0,0,alpha,025
+	animation100.pattern140,overlay,-1,100,0,0
 	
-	animation11.interval,never
-	animation11.pattern0  ,overlay,10100,0 ,14,-1300,alpha,000
-	animation11.pattern1  ,overlay,10101,50,9 ,-1290,alpha,025
-	animation11.pattern2  ,overlay,10102,50,5 ,-1280,alpha,050
-	animation11.pattern3  ,overlay,10103,50,2 ,-1270,alpha,076
-	animation11.pattern4  ,overlay,10104,50,0 ,-1260,alpha,101
-	animation11.pattern5  ,overlay,10105,50,2 ,-1250,alpha,127
-	animation11.pattern6  ,overlay,10106,50,5 ,-1240,alpha,152
-	animation11.pattern7  ,overlay,10107,50,9 ,-1230,alpha,178
-	animation11.pattern8  ,overlay,10108,50,14,-1220,alpha,203
-	animation11.pattern9  ,overlay,10109,50,18,-1210,alpha,229
-	animation11.pattern10 ,overlay,10100,50,21,-1200,alpha,255
-	animation11.pattern11 ,overlay,10101,50,23,-1190
-	animation11.pattern12 ,overlay,10102,50,21,-1180
-	animation11.pattern13 ,overlay,10103,50,18,-1170
-	animation11.pattern14 ,overlay,10104,50,14,-1160
-	animation11.pattern15 ,overlay,10105,50,9 ,-1150
-	animation11.pattern16 ,overlay,10106,50,5 ,-1140
-	animation11.pattern17 ,overlay,10107,50,2 ,-1130
-	animation11.pattern18 ,overlay,10108,50,0 ,-1120
-	animation11.pattern19 ,overlay,10109,50,2 ,-1110
-	animation11.pattern20 ,overlay,10100,50,5 ,-1100
-	animation11.pattern21 ,overlay,10101,50,9 ,-1090
-	animation11.pattern22 ,overlay,10102,50,14,-1080
-	animation11.pattern23 ,overlay,10103,50,18,-1070
-	animation11.pattern24 ,overlay,10104,50,21,-1060
-	animation11.pattern25 ,overlay,10105,50,23,-1050
-	animation11.pattern26 ,overlay,10106,50,21,-1040
-	animation11.pattern27 ,overlay,10107,50,18,-1030
-	animation11.pattern28 ,overlay,10108,50,14,-1020
-	animation11.pattern29 ,overlay,10109,50,9 ,-1010
-	animation11.pattern30 ,overlay,10100,50,5 ,-1000
-	animation11.pattern31 ,overlay,10101,50,2 ,-990 
-	animation11.pattern32 ,overlay,10102,50,0 ,-980 
-	animation11.pattern33 ,overlay,10103,50,2 ,-970 
-	animation11.pattern34 ,overlay,10104,50,5 ,-960 
-	animation11.pattern35 ,overlay,10105,50,9 ,-950 
-	animation11.pattern36 ,overlay,10106,50,14,-940 
-	animation11.pattern37 ,overlay,10107,50,18,-930 
-	animation11.pattern38 ,overlay,10108,50,21,-920 
-	animation11.pattern39 ,overlay,10109,50,23,-910 
-	animation11.pattern40 ,overlay,10100,50,21,-900 
-	animation11.pattern41 ,overlay,10101,50,18,-890 
-	animation11.pattern42 ,overlay,10102,50,14,-880 
-	animation11.pattern43 ,overlay,10103,50,9 ,-870 
-	animation11.pattern44 ,overlay,10104,50,5 ,-860 
-	animation11.pattern45 ,overlay,10105,50,2 ,-850 
-	animation11.pattern46 ,overlay,10106,50,0 ,-840 
-	animation11.pattern47 ,overlay,10107,50,2 ,-830 
-	animation11.pattern48 ,overlay,10108,50,5 ,-820 
-	animation11.pattern49 ,overlay,10109,50,9 ,-810 
-	animation11.pattern50 ,overlay,10100,50,14,-800 
-	animation11.pattern51 ,overlay,10101,50,18,-790 
-	animation11.pattern52 ,overlay,10102,50,21,-780 
-	animation11.pattern53 ,overlay,10103,50,23,-770 
-	animation11.pattern54 ,overlay,10104,50,21,-760 
-	animation11.pattern55 ,overlay,10105,50,18,-750 
-	animation11.pattern56 ,overlay,10106,50,14,-740 
-	animation11.pattern57 ,overlay,10107,50,9 ,-730 
-	animation11.pattern58 ,overlay,10108,50,5 ,-720 
-	animation11.pattern59 ,overlay,10109,50,2 ,-710 
-	animation11.pattern60 ,overlay,10100,50,0 ,-700 
-	animation11.pattern61 ,overlay,10101,50,2 ,-690 
-	animation11.pattern62 ,overlay,10102,50,5 ,-680 
-	animation11.pattern63 ,overlay,10103,50,9 ,-670 
-	animation11.pattern64 ,overlay,10104,50,14,-660 
-	animation11.pattern65 ,overlay,10105,50,18,-650 
-	animation11.pattern66 ,overlay,10106,50,21,-640 
-	animation11.pattern67 ,overlay,10107,50,23,-630 
-	animation11.pattern68 ,overlay,10108,50,21,-620 
-	animation11.pattern69 ,overlay,10109,50,18,-610 
-	animation11.pattern70 ,overlay,10100,50,14,-600 
-	animation11.pattern71 ,overlay,10101,50,9 ,-590 
-	animation11.pattern72 ,overlay,10102,50,5 ,-580 
-	animation11.pattern73 ,overlay,10103,50,2 ,-570 
-	animation11.pattern74 ,overlay,10104,50,0 ,-560 
-	animation11.pattern75 ,overlay,10105,50,2 ,-550 
-	animation11.pattern76 ,overlay,10106,50,5 ,-540 
-	animation11.pattern77 ,overlay,10107,50,9 ,-530 
-	animation11.pattern78 ,overlay,10108,50,14,-520 
-	animation11.pattern79 ,overlay,10109,50,18,-510 
-	animation11.pattern80 ,overlay,10100,50,21,-500 
-	animation11.pattern81 ,overlay,10101,50,23,-490 
-	animation11.pattern82 ,overlay,10102,50,21,-480 
-	animation11.pattern83 ,overlay,10103,50,18,-470 
-	animation11.pattern84 ,overlay,10104,50,14,-460 
-	animation11.pattern85 ,overlay,10105,50,9 ,-450 
-	animation11.pattern86 ,overlay,10106,50,5 ,-440 
-	animation11.pattern87 ,overlay,10107,50,2 ,-430 
-	animation11.pattern88 ,overlay,10108,50,0 ,-420 
-	animation11.pattern89 ,overlay,10109,50,2 ,-410 
-	animation11.pattern90 ,overlay,10100,50,5 ,-400 
-	animation11.pattern91 ,overlay,10101,50,9 ,-390 
-	animation11.pattern92 ,overlay,10102,50,14,-380 
-	animation11.pattern93 ,overlay,10103,50,18,-370 
-	animation11.pattern94 ,overlay,10104,50,21,-360 
-	animation11.pattern95 ,overlay,10105,50,23,-350 
-	animation11.pattern96 ,overlay,10106,50,21,-340 
-	animation11.pattern97 ,overlay,10107,50,18,-330 
-	animation11.pattern98 ,overlay,10108,50,14,-320 
-	animation11.pattern99 ,overlay,10109,50,9 ,-310 
-	animation11.pattern100,overlay,10100,50,5 ,-300 
-	animation11.pattern101,overlay,10101,50,2 ,-290 
-	animation11.pattern102,overlay,10102,50,0 ,-280 
-	animation11.pattern103,overlay,10103,50,2 ,-270 
-	animation11.pattern104,overlay,10104,50,5 ,-260 
-	animation11.pattern105,overlay,10105,50,9 ,-250 
-	animation11.pattern106,overlay,10106,50,14,-240 
-	animation11.pattern107,overlay,10107,50,18,-230 
-	animation11.pattern108,overlay,10108,50,21,-220 
-	animation11.pattern109,overlay,10109,50,23,-210 
-	animation11.pattern110,overlay,10100,50,21,-200 
-	animation11.pattern111,overlay,10101,50,18,-190 
-	animation11.pattern112,overlay,10102,50,14,-180 
-	animation11.pattern113,overlay,10103,50,9 ,-170 
-	animation11.pattern114,overlay,10104,50,5 ,-160 
-	animation11.pattern115,overlay,10105,50,2 ,-150 
-	animation11.pattern116,overlay,10106,50,0 ,-140 
-	animation11.pattern117,overlay,10107,50,2 ,-130 
-	animation11.pattern118,overlay,10108,50,5 ,-120 
-	animation11.pattern119,overlay,10109,50,9 ,-110 
-	animation11.pattern120,overlay,10100,50,14,-100 
-	animation11.pattern121,overlay,10101,50,18,-90  
-	animation11.pattern122,overlay,10102,50,21,-80  
-	animation11.pattern123,overlay,10103,50,23,-70  
-	animation11.pattern124,overlay,10104,50,21,-60  
-	animation11.pattern125,overlay,10105,50,18,-50  
-	animation11.pattern126,overlay,10106,50,14,-40  
-	animation11.pattern127,overlay,10107,50,9 ,-30  
-	animation11.pattern128,overlay,10108,50,5 ,-20  
-	animation11.pattern129,overlay,10109,50,2 ,-10  
-	animation11.pattern130,overlay,10100,50,0 ,0,alpha,255
-	animation11.pattern131,overlay,10100,100,0,0,alpha,229
-	animation11.pattern132,overlay,10100,100,0,0,alpha,203
-	animation11.pattern133,overlay,10100,100,0,0,alpha,178
-	animation11.pattern134,overlay,10100,100,0,0,alpha,152
-	animation11.pattern135,overlay,10100,100,0,0,alpha,127
-	animation11.pattern136,overlay,10100,100,0,0,alpha,101
-	animation11.pattern137,overlay,10100,100,0,0,alpha,076
-	animation11.pattern138,overlay,10100,100,0,0,alpha,050
-	animation11.pattern139,overlay,10100,100,0,0,alpha,025
-	animation11.pattern140,overlay,-1,100,0,0
+	animation101.interval,never
+	animation101.pattern0  ,overlay,10107,0 ,14,-1300,alpha,000
+	animation101.pattern1  ,overlay,10108,50,9 ,-1290,alpha,025
+	animation101.pattern2  ,overlay,10109,50,5 ,-1280,alpha,050
+	animation101.pattern3  ,overlay,10100,50,2 ,-1270,alpha,076
+	animation101.pattern4  ,overlay,10101,50,0 ,-1260,alpha,101
+	animation101.pattern5  ,overlay,10102,50,2 ,-1250,alpha,127
+	animation101.pattern6  ,overlay,10103,50,5 ,-1240,alpha,152
+	animation101.pattern7  ,overlay,10104,50,9 ,-1230,alpha,178
+	animation101.pattern8  ,overlay,10105,50,14,-1220,alpha,203
+	animation101.pattern9  ,overlay,10106,50,18,-1210,alpha,229
+	animation101.pattern10 ,overlay,10107,50,21,-1200,alpha,255
+	animation101.pattern11 ,overlay,10108,50,23,-1190
+	animation101.pattern12 ,overlay,10109,50,21,-1180
+	animation101.pattern13 ,overlay,10100,50,18,-1170
+	animation101.pattern14 ,overlay,10101,50,14,-1160
+	animation101.pattern15 ,overlay,10102,50,9 ,-1150
+	animation101.pattern16 ,overlay,10103,50,5 ,-1140
+	animation101.pattern17 ,overlay,10104,50,2 ,-1130
+	animation101.pattern18 ,overlay,10105,50,0 ,-1120
+	animation101.pattern19 ,overlay,10106,50,2 ,-1110
+	animation101.pattern20 ,overlay,10107,50,5 ,-1100
+	animation101.pattern21 ,overlay,10108,50,9 ,-1090
+	animation101.pattern22 ,overlay,10109,50,14,-1080
+	animation101.pattern23 ,overlay,10100,50,18,-1070
+	animation101.pattern24 ,overlay,10101,50,21,-1060
+	animation101.pattern25 ,overlay,10102,50,23,-1050
+	animation101.pattern26 ,overlay,10103,50,21,-1040
+	animation101.pattern27 ,overlay,10104,50,18,-1030
+	animation101.pattern28 ,overlay,10105,50,14,-1020
+	animation101.pattern29 ,overlay,10106,50,9 ,-1010
+	animation101.pattern30 ,overlay,10107,50,5 ,-1000
+	animation101.pattern31 ,overlay,10108,50,2 ,-990 
+	animation101.pattern32 ,overlay,10109,50,0 ,-980 
+	animation101.pattern33 ,overlay,10100,50,2 ,-970 
+	animation101.pattern34 ,overlay,10101,50,5 ,-960 
+	animation101.pattern35 ,overlay,10102,50,9 ,-950 
+	animation101.pattern36 ,overlay,10103,50,14,-940 
+	animation101.pattern37 ,overlay,10104,50,18,-930 
+	animation101.pattern38 ,overlay,10105,50,21,-920 
+	animation101.pattern39 ,overlay,10106,50,23,-910 
+	animation101.pattern40 ,overlay,10107,50,21,-900 
+	animation101.pattern41 ,overlay,10108,50,18,-890 
+	animation101.pattern42 ,overlay,10109,50,14,-880 
+	animation101.pattern43 ,overlay,10100,50,9 ,-870 
+	animation101.pattern44 ,overlay,10101,50,5 ,-860 
+	animation101.pattern45 ,overlay,10102,50,2 ,-850 
+	animation101.pattern46 ,overlay,10103,50,0 ,-840 
+	animation101.pattern47 ,overlay,10104,50,2 ,-830 
+	animation101.pattern48 ,overlay,10105,50,5 ,-820 
+	animation101.pattern49 ,overlay,10106,50,9 ,-810 
+	animation101.pattern50 ,overlay,10107,50,14,-800 
+	animation101.pattern51 ,overlay,10108,50,18,-790 
+	animation101.pattern52 ,overlay,10109,50,21,-780 
+	animation101.pattern53 ,overlay,10100,50,23,-770 
+	animation101.pattern54 ,overlay,10101,50,21,-760 
+	animation101.pattern55 ,overlay,10102,50,18,-750 
+	animation101.pattern56 ,overlay,10103,50,14,-740 
+	animation101.pattern57 ,overlay,10104,50,9 ,-730 
+	animation101.pattern58 ,overlay,10105,50,5 ,-720 
+	animation101.pattern59 ,overlay,10106,50,2 ,-710 
+	animation101.pattern60 ,overlay,10107,50,0 ,-700 
+	animation101.pattern61 ,overlay,10108,50,2 ,-690 
+	animation101.pattern62 ,overlay,10109,50,5 ,-680 
+	animation101.pattern63 ,overlay,10100,50,9 ,-670 
+	animation101.pattern64 ,overlay,10101,50,14,-660 
+	animation101.pattern65 ,overlay,10102,50,18,-650 
+	animation101.pattern66 ,overlay,10103,50,21,-640 
+	animation101.pattern67 ,overlay,10104,50,23,-630 
+	animation101.pattern68 ,overlay,10105,50,21,-620 
+	animation101.pattern69 ,overlay,10106,50,18,-610 
+	animation101.pattern70 ,overlay,10107,50,14,-600 
+	animation101.pattern71 ,overlay,10108,50,9 ,-590 
+	animation101.pattern72 ,overlay,10109,50,5 ,-580 
+	animation101.pattern73 ,overlay,10100,50,2 ,-570 
+	animation101.pattern74 ,overlay,10101,50,0 ,-560 
+	animation101.pattern75 ,overlay,10102,50,2 ,-550 
+	animation101.pattern76 ,overlay,10103,50,5 ,-540 
+	animation101.pattern77 ,overlay,10104,50,9 ,-530 
+	animation101.pattern78 ,overlay,10105,50,14,-520 
+	animation101.pattern79 ,overlay,10106,50,18,-510 
+	animation101.pattern80 ,overlay,10107,50,21,-500 
+	animation101.pattern81 ,overlay,10108,50,23,-490 
+	animation101.pattern82 ,overlay,10109,50,21,-480 
+	animation101.pattern83 ,overlay,10100,50,18,-470 
+	animation101.pattern84 ,overlay,10101,50,14,-460 
+	animation101.pattern85 ,overlay,10102,50,9 ,-450 
+	animation101.pattern86 ,overlay,10103,50,5 ,-440 
+	animation101.pattern87 ,overlay,10104,50,2 ,-430 
+	animation101.pattern88 ,overlay,10105,50,0 ,-420 
+	animation101.pattern89 ,overlay,10106,50,2 ,-410 
+	animation101.pattern90 ,overlay,10107,50,5 ,-400 
+	animation101.pattern91 ,overlay,10108,50,9 ,-390 
+	animation101.pattern92 ,overlay,10109,50,14,-380 
+	animation101.pattern93 ,overlay,10100,50,18,-370 
+	animation101.pattern94 ,overlay,10101,50,21,-360 
+	animation101.pattern95 ,overlay,10102,50,23,-350 
+	animation101.pattern96 ,overlay,10103,50,21,-340 
+	animation101.pattern97 ,overlay,10104,50,18,-330 
+	animation101.pattern98 ,overlay,10105,50,14,-320 
+	animation101.pattern99 ,overlay,10106,50,9 ,-310 
+	animation101.pattern100,overlay,10107,50,5 ,-300 
+	animation101.pattern101,overlay,10108,50,2 ,-290 
+	animation101.pattern102,overlay,10109,50,0 ,-280 
+	animation101.pattern103,overlay,10100,50,2 ,-270 
+	animation101.pattern104,overlay,10101,50,5 ,-260 
+	animation101.pattern105,overlay,10102,50,9 ,-250 
+	animation101.pattern106,overlay,10103,50,14,-240 
+	animation101.pattern107,overlay,10104,50,18,-230 
+	animation101.pattern108,overlay,10105,50,21,-220 
+	animation101.pattern109,overlay,10106,50,23,-210 
+	animation101.pattern110,overlay,10107,50,21,-200 
+	animation101.pattern111,overlay,10108,50,18,-190 
+	animation101.pattern112,overlay,10109,50,14,-180 
+	animation101.pattern113,overlay,10100,50,9 ,-170 
+	animation101.pattern114,overlay,10101,50,5 ,-160 
+	animation101.pattern115,overlay,10102,50,2 ,-150 
+	animation101.pattern116,overlay,10103,50,0 ,-140 
+	animation101.pattern117,overlay,10104,50,2 ,-130 
+	animation101.pattern118,overlay,10105,50,5 ,-120 
+	animation101.pattern119,overlay,10106,50,9 ,-110 
+	animation101.pattern120,overlay,10107,50,14,-100 
+	animation101.pattern121,overlay,10108,50,18,-90  
+	animation101.pattern122,overlay,10109,50,21,-80  
+	animation101.pattern123,overlay,10100,50,23,-70  
+	animation101.pattern124,overlay,10101,50,21,-60  
+	animation101.pattern125,overlay,10102,50,18,-50  
+	animation101.pattern126,overlay,10103,50,14,-40  
+	animation101.pattern127,overlay,10104,50,9 ,-30  
+	animation101.pattern128,overlay,10105,50,5 ,-20  
+	animation101.pattern129,overlay,10106,50,2 ,-10  
+	animation101.pattern130,overlay,10107,50,0 ,0,alpha,255
+	animation101.pattern131,overlay,10107,100,0,0,alpha,229
+	animation101.pattern132,overlay,10107,100,0,0,alpha,203
+	animation101.pattern133,overlay,10107,100,0,0,alpha,178
+	animation101.pattern134,overlay,10107,100,0,0,alpha,152
+	animation101.pattern135,overlay,10107,100,0,0,alpha,127
+	animation101.pattern136,overlay,10107,100,0,0,alpha,101
+	animation101.pattern137,overlay,10107,100,0,0,alpha,076
+	animation101.pattern138,overlay,10107,100,0,0,alpha,050
+	animation101.pattern139,overlay,10107,100,0,0,alpha,025
+	animation101.pattern140,overlay,-1,100,0,0
 	
-	animation12.interval,never
-	animation12.pattern0  ,overlay,10200,0 ,14,-1300,alpha,000
-	animation12.pattern1  ,overlay,10201,50,9 ,-1290,alpha,025
-	animation12.pattern2  ,overlay,10202,50,5 ,-1280,alpha,050
-	animation12.pattern3  ,overlay,10203,50,2 ,-1270,alpha,076
-	animation12.pattern4  ,overlay,10204,50,0 ,-1260,alpha,101
-	animation12.pattern5  ,overlay,10205,50,2 ,-1250,alpha,127
-	animation12.pattern6  ,overlay,10206,50,5 ,-1240,alpha,152
-	animation12.pattern7  ,overlay,10207,50,9 ,-1230,alpha,178
-	animation12.pattern8  ,overlay,10208,50,14,-1220,alpha,203
-	animation12.pattern9  ,overlay,10209,50,18,-1210,alpha,229
-	animation12.pattern10 ,overlay,10200,50,21,-1200,alpha,255
-	animation12.pattern11 ,overlay,10201,50,23,-1190
-	animation12.pattern12 ,overlay,10202,50,21,-1180
-	animation12.pattern13 ,overlay,10203,50,18,-1170
-	animation12.pattern14 ,overlay,10204,50,14,-1160
-	animation12.pattern15 ,overlay,10205,50,9 ,-1150
-	animation12.pattern16 ,overlay,10206,50,5 ,-1140
-	animation12.pattern17 ,overlay,10207,50,2 ,-1130
-	animation12.pattern18 ,overlay,10208,50,0 ,-1120
-	animation12.pattern19 ,overlay,10209,50,2 ,-1110
-	animation12.pattern20 ,overlay,10200,50,5 ,-1100
-	animation12.pattern21 ,overlay,10201,50,9 ,-1090
-	animation12.pattern22 ,overlay,10202,50,14,-1080
-	animation12.pattern23 ,overlay,10203,50,18,-1070
-	animation12.pattern24 ,overlay,10204,50,21,-1060
-	animation12.pattern25 ,overlay,10205,50,23,-1050
-	animation12.pattern26 ,overlay,10206,50,21,-1040
-	animation12.pattern27 ,overlay,10207,50,18,-1030
-	animation12.pattern28 ,overlay,10208,50,14,-1020
-	animation12.pattern29 ,overlay,10209,50,9 ,-1010
-	animation12.pattern30 ,overlay,10200,50,5 ,-1000
-	animation12.pattern31 ,overlay,10201,50,2 ,-990 
-	animation12.pattern32 ,overlay,10202,50,0 ,-980 
-	animation12.pattern33 ,overlay,10203,50,2 ,-970 
-	animation12.pattern34 ,overlay,10204,50,5 ,-960 
-	animation12.pattern35 ,overlay,10205,50,9 ,-950 
-	animation12.pattern36 ,overlay,10206,50,14,-940 
-	animation12.pattern37 ,overlay,10207,50,18,-930 
-	animation12.pattern38 ,overlay,10208,50,21,-920 
-	animation12.pattern39 ,overlay,10209,50,23,-910 
-	animation12.pattern40 ,overlay,10200,50,21,-900 
-	animation12.pattern41 ,overlay,10201,50,18,-890 
-	animation12.pattern42 ,overlay,10202,50,14,-880 
-	animation12.pattern43 ,overlay,10203,50,9 ,-870 
-	animation12.pattern44 ,overlay,10204,50,5 ,-860 
-	animation12.pattern45 ,overlay,10205,50,2 ,-850 
-	animation12.pattern46 ,overlay,10206,50,0 ,-840 
-	animation12.pattern47 ,overlay,10207,50,2 ,-830 
-	animation12.pattern48 ,overlay,10208,50,5 ,-820 
-	animation12.pattern49 ,overlay,10209,50,9 ,-810 
-	animation12.pattern50 ,overlay,10200,50,14,-800 
-	animation12.pattern51 ,overlay,10201,50,18,-790 
-	animation12.pattern52 ,overlay,10202,50,21,-780 
-	animation12.pattern53 ,overlay,10203,50,23,-770 
-	animation12.pattern54 ,overlay,10204,50,21,-760 
-	animation12.pattern55 ,overlay,10205,50,18,-750 
-	animation12.pattern56 ,overlay,10206,50,14,-740 
-	animation12.pattern57 ,overlay,10207,50,9 ,-730 
-	animation12.pattern58 ,overlay,10208,50,5 ,-720 
-	animation12.pattern59 ,overlay,10209,50,2 ,-710 
-	animation12.pattern60 ,overlay,10200,50,0 ,-700 
-	animation12.pattern61 ,overlay,10201,50,2 ,-690 
-	animation12.pattern62 ,overlay,10202,50,5 ,-680 
-	animation12.pattern63 ,overlay,10203,50,9 ,-670 
-	animation12.pattern64 ,overlay,10204,50,14,-660 
-	animation12.pattern65 ,overlay,10205,50,18,-650 
-	animation12.pattern66 ,overlay,10206,50,21,-640 
-	animation12.pattern67 ,overlay,10207,50,23,-630 
-	animation12.pattern68 ,overlay,10208,50,21,-620 
-	animation12.pattern69 ,overlay,10209,50,18,-610 
-	animation12.pattern70 ,overlay,10200,50,14,-600 
-	animation12.pattern71 ,overlay,10201,50,9 ,-590 
-	animation12.pattern72 ,overlay,10202,50,5 ,-580 
-	animation12.pattern73 ,overlay,10203,50,2 ,-570 
-	animation12.pattern74 ,overlay,10204,50,0 ,-560 
-	animation12.pattern75 ,overlay,10205,50,2 ,-550 
-	animation12.pattern76 ,overlay,10206,50,5 ,-540 
-	animation12.pattern77 ,overlay,10207,50,9 ,-530 
-	animation12.pattern78 ,overlay,10208,50,14,-520 
-	animation12.pattern79 ,overlay,10209,50,18,-510 
-	animation12.pattern80 ,overlay,10200,50,21,-500 
-	animation12.pattern81 ,overlay,10201,50,23,-490 
-	animation12.pattern82 ,overlay,10202,50,21,-480 
-	animation12.pattern83 ,overlay,10203,50,18,-470 
-	animation12.pattern84 ,overlay,10204,50,14,-460 
-	animation12.pattern85 ,overlay,10205,50,9 ,-450 
-	animation12.pattern86 ,overlay,10206,50,5 ,-440 
-	animation12.pattern87 ,overlay,10207,50,2 ,-430 
-	animation12.pattern88 ,overlay,10208,50,0 ,-420 
-	animation12.pattern89 ,overlay,10209,50,2 ,-410 
-	animation12.pattern90 ,overlay,10200,50,5 ,-400 
-	animation12.pattern91 ,overlay,10201,50,9 ,-390 
-	animation12.pattern92 ,overlay,10202,50,14,-380 
-	animation12.pattern93 ,overlay,10203,50,18,-370 
-	animation12.pattern94 ,overlay,10204,50,21,-360 
-	animation12.pattern95 ,overlay,10205,50,23,-350 
-	animation12.pattern96 ,overlay,10206,50,21,-340 
-	animation12.pattern97 ,overlay,10207,50,18,-330 
-	animation12.pattern98 ,overlay,10208,50,14,-320 
-	animation12.pattern99 ,overlay,10209,50,9 ,-310 
-	animation12.pattern100,overlay,10200,50,5 ,-300 
-	animation12.pattern101,overlay,10201,50,2 ,-290 
-	animation12.pattern102,overlay,10202,50,0 ,-280 
-	animation12.pattern103,overlay,10203,50,2 ,-270 
-	animation12.pattern104,overlay,10204,50,5 ,-260 
-	animation12.pattern105,overlay,10205,50,9 ,-250 
-	animation12.pattern106,overlay,10206,50,14,-240 
-	animation12.pattern107,overlay,10207,50,18,-230 
-	animation12.pattern108,overlay,10208,50,21,-220 
-	animation12.pattern109,overlay,10209,50,23,-210 
-	animation12.pattern110,overlay,10200,50,21,-200 
-	animation12.pattern111,overlay,10201,50,18,-190 
-	animation12.pattern112,overlay,10202,50,14,-180 
-	animation12.pattern113,overlay,10203,50,9 ,-170 
-	animation12.pattern114,overlay,10204,50,5 ,-160 
-	animation12.pattern115,overlay,10205,50,2 ,-150 
-	animation12.pattern116,overlay,10206,50,0 ,-140 
-	animation12.pattern117,overlay,10207,50,2 ,-130 
-	animation12.pattern118,overlay,10208,50,5 ,-120 
-	animation12.pattern119,overlay,10209,50,9 ,-110 
-	animation12.pattern120,overlay,10200,50,14,-100 
-	animation12.pattern121,overlay,10201,50,18,-90  
-	animation12.pattern122,overlay,10202,50,21,-80  
-	animation12.pattern123,overlay,10203,50,23,-70  
-	animation12.pattern124,overlay,10204,50,21,-60  
-	animation12.pattern125,overlay,10205,50,18,-50  
-	animation12.pattern126,overlay,10206,50,14,-40  
-	animation12.pattern127,overlay,10207,50,9 ,-30  
-	animation12.pattern128,overlay,10208,50,5 ,-20  
-	animation12.pattern129,overlay,10209,50,2 ,-10  
-	animation12.pattern130,overlay,10200,50,0 ,0,alpha,255
-	animation12.pattern131,overlay,10200,100,0,0,alpha,229
-	animation12.pattern132,overlay,10200,100,0,0,alpha,203
-	animation12.pattern133,overlay,10200,100,0,0,alpha,178
-	animation12.pattern134,overlay,10200,100,0,0,alpha,152
-	animation12.pattern135,overlay,10200,100,0,0,alpha,127
-	animation12.pattern136,overlay,10200,100,0,0,alpha,101
-	animation12.pattern137,overlay,10200,100,0,0,alpha,076
-	animation12.pattern138,overlay,10200,100,0,0,alpha,050
-	animation12.pattern139,overlay,10200,100,0,0,alpha,025
-	animation12.pattern140,overlay,-1,100,0,0
+	animation102.interval,never
+	animation102.pattern0  ,overlay,10201,0 ,14,-1300,alpha,000
+	animation102.pattern1  ,overlay,10202,50,9 ,-1290,alpha,025
+	animation102.pattern2  ,overlay,10203,50,5 ,-1280,alpha,050
+	animation102.pattern3  ,overlay,10204,50,2 ,-1270,alpha,076
+	animation102.pattern4  ,overlay,10205,50,0 ,-1260,alpha,101
+	animation102.pattern5  ,overlay,10206,50,2 ,-1250,alpha,127
+	animation102.pattern6  ,overlay,10207,50,5 ,-1240,alpha,152
+	animation102.pattern7  ,overlay,10208,50,9 ,-1230,alpha,178
+	animation102.pattern8  ,overlay,10209,50,14,-1220,alpha,203
+	animation102.pattern9  ,overlay,10200,50,18,-1210,alpha,229
+	animation102.pattern10 ,overlay,10201,50,21,-1200,alpha,255
+	animation102.pattern11 ,overlay,10202,50,23,-1190
+	animation102.pattern12 ,overlay,10203,50,21,-1180
+	animation102.pattern13 ,overlay,10204,50,18,-1170
+	animation102.pattern14 ,overlay,10205,50,14,-1160
+	animation102.pattern15 ,overlay,10206,50,9 ,-1150
+	animation102.pattern16 ,overlay,10207,50,5 ,-1140
+	animation102.pattern17 ,overlay,10208,50,2 ,-1130
+	animation102.pattern18 ,overlay,10209,50,0 ,-1120
+	animation102.pattern19 ,overlay,10200,50,2 ,-1110
+	animation102.pattern20 ,overlay,10201,50,5 ,-1100
+	animation102.pattern21 ,overlay,10202,50,9 ,-1090
+	animation102.pattern22 ,overlay,10203,50,14,-1080
+	animation102.pattern23 ,overlay,10204,50,18,-1070
+	animation102.pattern24 ,overlay,10205,50,21,-1060
+	animation102.pattern25 ,overlay,10206,50,23,-1050
+	animation102.pattern26 ,overlay,10207,50,21,-1040
+	animation102.pattern27 ,overlay,10208,50,18,-1030
+	animation102.pattern28 ,overlay,10209,50,14,-1020
+	animation102.pattern29 ,overlay,10200,50,9 ,-1010
+	animation102.pattern30 ,overlay,10201,50,5 ,-1000
+	animation102.pattern31 ,overlay,10202,50,2 ,-990 
+	animation102.pattern32 ,overlay,10203,50,0 ,-980 
+	animation102.pattern33 ,overlay,10204,50,2 ,-970 
+	animation102.pattern34 ,overlay,10205,50,5 ,-960 
+	animation102.pattern35 ,overlay,10206,50,9 ,-950 
+	animation102.pattern36 ,overlay,10207,50,14,-940 
+	animation102.pattern37 ,overlay,10208,50,18,-930 
+	animation102.pattern38 ,overlay,10209,50,21,-920 
+	animation102.pattern39 ,overlay,10200,50,23,-910 
+	animation102.pattern40 ,overlay,10201,50,21,-900 
+	animation102.pattern41 ,overlay,10202,50,18,-890 
+	animation102.pattern42 ,overlay,10203,50,14,-880 
+	animation102.pattern43 ,overlay,10204,50,9 ,-870 
+	animation102.pattern44 ,overlay,10205,50,5 ,-860 
+	animation102.pattern45 ,overlay,10206,50,2 ,-850 
+	animation102.pattern46 ,overlay,10207,50,0 ,-840 
+	animation102.pattern47 ,overlay,10208,50,2 ,-830 
+	animation102.pattern48 ,overlay,10209,50,5 ,-820 
+	animation102.pattern49 ,overlay,10200,50,9 ,-810 
+	animation102.pattern50 ,overlay,10201,50,14,-800 
+	animation102.pattern51 ,overlay,10202,50,18,-790 
+	animation102.pattern52 ,overlay,10203,50,21,-780 
+	animation102.pattern53 ,overlay,10204,50,23,-770 
+	animation102.pattern54 ,overlay,10205,50,21,-760 
+	animation102.pattern55 ,overlay,10206,50,18,-750 
+	animation102.pattern56 ,overlay,10207,50,14,-740 
+	animation102.pattern57 ,overlay,10208,50,9 ,-730 
+	animation102.pattern58 ,overlay,10209,50,5 ,-720 
+	animation102.pattern59 ,overlay,10200,50,2 ,-710 
+	animation102.pattern60 ,overlay,10201,50,0 ,-700 
+	animation102.pattern61 ,overlay,10202,50,2 ,-690 
+	animation102.pattern62 ,overlay,10203,50,5 ,-680 
+	animation102.pattern63 ,overlay,10204,50,9 ,-670 
+	animation102.pattern64 ,overlay,10205,50,14,-660 
+	animation102.pattern65 ,overlay,10206,50,18,-650 
+	animation102.pattern66 ,overlay,10207,50,21,-640 
+	animation102.pattern67 ,overlay,10208,50,23,-630 
+	animation102.pattern68 ,overlay,10209,50,21,-620 
+	animation102.pattern69 ,overlay,10200,50,18,-610 
+	animation102.pattern70 ,overlay,10201,50,14,-600 
+	animation102.pattern71 ,overlay,10202,50,9 ,-590 
+	animation102.pattern72 ,overlay,10203,50,5 ,-580 
+	animation102.pattern73 ,overlay,10204,50,2 ,-570 
+	animation102.pattern74 ,overlay,10205,50,0 ,-560 
+	animation102.pattern75 ,overlay,10206,50,2 ,-550 
+	animation102.pattern76 ,overlay,10207,50,5 ,-540 
+	animation102.pattern77 ,overlay,10208,50,9 ,-530 
+	animation102.pattern78 ,overlay,10209,50,14,-520 
+	animation102.pattern79 ,overlay,10200,50,18,-510 
+	animation102.pattern80 ,overlay,10201,50,21,-500 
+	animation102.pattern81 ,overlay,10202,50,23,-490 
+	animation102.pattern82 ,overlay,10203,50,21,-480 
+	animation102.pattern83 ,overlay,10204,50,18,-470 
+	animation102.pattern84 ,overlay,10205,50,14,-460 
+	animation102.pattern85 ,overlay,10206,50,9 ,-450 
+	animation102.pattern86 ,overlay,10207,50,5 ,-440 
+	animation102.pattern87 ,overlay,10208,50,2 ,-430 
+	animation102.pattern88 ,overlay,10209,50,0 ,-420 
+	animation102.pattern89 ,overlay,10200,50,2 ,-410 
+	animation102.pattern90 ,overlay,10201,50,5 ,-400 
+	animation102.pattern91 ,overlay,10202,50,9 ,-390 
+	animation102.pattern92 ,overlay,10203,50,14,-380 
+	animation102.pattern93 ,overlay,10204,50,18,-370 
+	animation102.pattern94 ,overlay,10205,50,21,-360 
+	animation102.pattern95 ,overlay,10206,50,23,-350 
+	animation102.pattern96 ,overlay,10207,50,21,-340 
+	animation102.pattern97 ,overlay,10208,50,18,-330 
+	animation102.pattern98 ,overlay,10209,50,14,-320 
+	animation102.pattern99 ,overlay,10200,50,9 ,-310 
+	animation102.pattern100,overlay,10201,50,5 ,-300 
+	animation102.pattern101,overlay,10202,50,2 ,-290 
+	animation102.pattern102,overlay,10203,50,0 ,-280 
+	animation102.pattern103,overlay,10204,50,2 ,-270 
+	animation102.pattern104,overlay,10205,50,5 ,-260 
+	animation102.pattern105,overlay,10206,50,9 ,-250 
+	animation102.pattern106,overlay,10207,50,14,-240 
+	animation102.pattern107,overlay,10208,50,18,-230 
+	animation102.pattern108,overlay,10209,50,21,-220 
+	animation102.pattern109,overlay,10200,50,23,-210 
+	animation102.pattern110,overlay,10201,50,21,-200 
+	animation102.pattern111,overlay,10202,50,18,-190 
+	animation102.pattern112,overlay,10203,50,14,-180 
+	animation102.pattern113,overlay,10204,50,9 ,-170 
+	animation102.pattern114,overlay,10205,50,5 ,-160 
+	animation102.pattern115,overlay,10206,50,2 ,-150 
+	animation102.pattern116,overlay,10207,50,0 ,-140 
+	animation102.pattern117,overlay,10208,50,2 ,-130 
+	animation102.pattern118,overlay,10209,50,5 ,-120 
+	animation102.pattern119,overlay,10200,50,9 ,-110 
+	animation102.pattern120,overlay,10201,50,14,-100 
+	animation102.pattern121,overlay,10203,50,18,-90  
+	animation102.pattern122,overlay,10204,50,21,-80  
+	animation102.pattern123,overlay,10205,50,23,-70  
+	animation102.pattern124,overlay,10206,50,21,-60  
+	animation102.pattern125,overlay,10207,50,18,-50  
+	animation102.pattern126,overlay,10208,50,14,-40  
+	animation102.pattern127,overlay,10209,50,9 ,-30  
+	animation102.pattern128,overlay,10200,50,5 ,-20  
+	animation102.pattern129,overlay,10201,50,2 ,-10  
+	animation102.pattern130,overlay,10202,50,0 ,0,alpha,255
+	animation102.pattern131,overlay,10202,100,0,0,alpha,229
+	animation102.pattern132,overlay,10202,100,0,0,alpha,203
+	animation102.pattern133,overlay,10202,100,0,0,alpha,178
+	animation102.pattern134,overlay,10202,100,0,0,alpha,152
+	animation102.pattern135,overlay,10202,100,0,0,alpha,127
+	animation102.pattern136,overlay,10202,100,0,0,alpha,101
+	animation102.pattern137,overlay,10202,100,0,0,alpha,076
+	animation102.pattern138,overlay,10202,100,0,0,alpha,050
+	animation102.pattern139,overlay,10202,100,0,0,alpha,025
+	animation102.pattern140,overlay,-1,100,0,0
+	
+	animation103.interval,never
+	animation103.pattern0  ,overlay,10308,0  ,0 ,-1260,alpha,000
+	animation103.pattern1  ,overlay,10300,50 ,1 ,-1254,alpha,025
+	animation103.pattern2  ,overlay,10301,50 ,3 ,-1248,alpha,050
+	animation103.pattern3  ,overlay,10302,50 ,6 ,-1242,alpha,076
+	animation103.pattern4  ,overlay,10303,50 ,9 ,-1236,alpha,101
+	animation103.pattern5  ,overlay,10304,50 ,11,-1230,alpha,127
+	animation103.pattern6  ,overlay,10305,50 ,12,-1224,alpha,152
+	animation103.pattern7  ,overlay,10306,50 ,11,-1218,alpha,178
+	animation103.pattern8  ,overlay,10307,50 ,9 ,-1212,alpha,203
+	animation103.pattern9  ,overlay,10308,50 ,6 ,-1206,alpha,229
+	animation103.pattern10 ,overlay,10300,50 ,3 ,-1200,alpha,255
+	animation103.pattern11 ,overlay,10301,50 ,1 ,-1194
+	animation103.pattern12 ,overlay,10302,50 ,0 ,-1188
+	animation103.pattern13 ,overlay,10303,50 ,1 ,-1182
+	animation103.pattern14 ,overlay,10304,50 ,3 ,-1176
+	animation103.pattern15 ,overlay,10305,50 ,6 ,-1170
+	animation103.pattern16 ,overlay,10306,50 ,9 ,-1164
+	animation103.pattern17 ,overlay,10307,50 ,11,-1158
+	animation103.pattern18 ,overlay,10308,50 ,12,-1152
+	animation103.pattern19 ,overlay,10300,50 ,11,-1146
+	animation103.pattern20 ,overlay,10301,50 ,9 ,-1140
+	animation103.pattern21 ,overlay,10302,50 ,6 ,-1134
+	animation103.pattern22 ,overlay,10303,50 ,3 ,-1128
+	animation103.pattern23 ,overlay,10304,50 ,1 ,-1122
+	animation103.pattern24 ,overlay,10305,50 ,0 ,-1116
+	animation103.pattern25 ,overlay,10306,50 ,1 ,-1110
+	animation103.pattern26 ,overlay,10307,50 ,3 ,-1104
+	animation103.pattern27 ,overlay,10308,50 ,6 ,-1098
+	animation103.pattern28 ,overlay,10300,50 ,9 ,-1092
+	animation103.pattern29 ,overlay,10301,50 ,11,-1086
+	animation103.pattern30 ,overlay,10302,50 ,12,-1080
+	animation103.pattern31 ,overlay,10303,50 ,11,-1074
+	animation103.pattern32 ,overlay,10304,50 ,9 ,-1068
+	animation103.pattern33 ,overlay,10305,50 ,6 ,-1062
+	animation103.pattern34 ,overlay,10306,50 ,3 ,-1056
+	animation103.pattern35 ,overlay,10307,50 ,1 ,-1050
+	animation103.pattern36 ,overlay,10308,50 ,0 ,-1044
+	animation103.pattern37 ,overlay,10300,50 ,1 ,-1038
+	animation103.pattern38 ,overlay,10301,50 ,3 ,-1032
+	animation103.pattern39 ,overlay,10302,50 ,6 ,-1026
+	animation103.pattern40 ,overlay,10303,50 ,9 ,-1020
+	animation103.pattern41 ,overlay,10304,50 ,11,-1014
+	animation103.pattern42 ,overlay,10305,50 ,12,-1008
+	animation103.pattern43 ,overlay,10306,50 ,11,-1002
+	animation103.pattern44 ,overlay,10307,50 ,9 ,-996 
+	animation103.pattern45 ,overlay,10308,50 ,6 ,-990 
+	animation103.pattern46 ,overlay,10300,50 ,3 ,-984 
+	animation103.pattern47 ,overlay,10301,50 ,1 ,-978 
+	animation103.pattern48 ,overlay,10302,50 ,0 ,-972 
+	animation103.pattern49 ,overlay,10303,50 ,1 ,-966 
+	animation103.pattern50 ,overlay,10304,50 ,3 ,-960 
+	animation103.pattern51 ,overlay,10305,50 ,6 ,-954 
+	animation103.pattern52 ,overlay,10306,50 ,9 ,-948 
+	animation103.pattern53 ,overlay,10307,50 ,11,-942 
+	animation103.pattern54 ,overlay,10308,50 ,12,-936 
+	animation103.pattern55 ,overlay,10300,50 ,11,-930 
+	animation103.pattern56 ,overlay,10301,50 ,9 ,-924 
+	animation103.pattern57 ,overlay,10302,50 ,6 ,-918 
+	animation103.pattern58 ,overlay,10303,50 ,3 ,-912 
+	animation103.pattern59 ,overlay,10304,50 ,1 ,-906 
+	animation103.pattern60 ,overlay,10305,50 ,0 ,-900 
+	animation103.pattern61 ,overlay,10306,50 ,1 ,-894 
+	animation103.pattern62 ,overlay,10307,50 ,3 ,-888 
+	animation103.pattern63 ,overlay,10308,50 ,6 ,-882 
+	animation103.pattern64 ,overlay,10300,50 ,9 ,-876 
+	animation103.pattern65 ,overlay,10301,50 ,11,-870 
+	animation103.pattern66 ,overlay,10302,50 ,12,-864 
+	animation103.pattern67 ,overlay,10303,50 ,11,-858 
+	animation103.pattern68 ,overlay,10304,50 ,9 ,-852 
+	animation103.pattern69 ,overlay,10305,50 ,6 ,-846 
+	animation103.pattern70 ,overlay,10306,50 ,3 ,-840 
+	animation103.pattern71 ,overlay,10307,50 ,1 ,-834 
+	animation103.pattern72 ,overlay,10308,50 ,0 ,-828 
+	animation103.pattern73 ,overlay,10300,50 ,1 ,-822 
+	animation103.pattern74 ,overlay,10301,50 ,3 ,-816 
+	animation103.pattern75 ,overlay,10302,50 ,6 ,-810 
+	animation103.pattern76 ,overlay,10303,50 ,9 ,-804 
+	animation103.pattern77 ,overlay,10304,50 ,11,-798 
+	animation103.pattern78 ,overlay,10305,50 ,12,-792 
+	animation103.pattern79 ,overlay,10306,50 ,11,-786 
+	animation103.pattern80 ,overlay,10307,50 ,9 ,-780 
+	animation103.pattern81 ,overlay,10308,50 ,6 ,-774 
+	animation103.pattern82 ,overlay,10300,50 ,3 ,-768 
+	animation103.pattern83 ,overlay,10301,50 ,1 ,-762 
+	animation103.pattern84 ,overlay,10302,50 ,0 ,-756 
+	animation103.pattern85 ,overlay,10303,50 ,1 ,-750 
+	animation103.pattern86 ,overlay,10304,50 ,3 ,-744 
+	animation103.pattern87 ,overlay,10305,50 ,6 ,-738 
+	animation103.pattern88 ,overlay,10306,50 ,9 ,-732 
+	animation103.pattern89 ,overlay,10307,50 ,11,-726 
+	animation103.pattern90 ,overlay,10308,50 ,12,-720 
+	animation103.pattern91 ,overlay,10300,50 ,11,-714 
+	animation103.pattern92 ,overlay,10301,50 ,9 ,-708 
+	animation103.pattern93 ,overlay,10302,50 ,6 ,-702 
+	animation103.pattern94 ,overlay,10303,50 ,3 ,-696 
+	animation103.pattern95 ,overlay,10304,50 ,1 ,-690 
+	animation103.pattern96 ,overlay,10305,50 ,0 ,-684 
+	animation103.pattern97 ,overlay,10306,50 ,1 ,-678 
+	animation103.pattern98 ,overlay,10307,50 ,3 ,-672 
+	animation103.pattern99 ,overlay,10308,50 ,6 ,-666 
+	animation103.pattern100,overlay,10300,50 ,9 ,-660 
+	animation103.pattern101,overlay,10301,50 ,11,-654 
+	animation103.pattern102,overlay,10302,50 ,12,-648 
+	animation103.pattern103,overlay,10303,50 ,11,-642 
+	animation103.pattern104,overlay,10304,50 ,9 ,-636 
+	animation103.pattern105,overlay,10305,50 ,6 ,-630 
+	animation103.pattern106,overlay,10306,50 ,3 ,-624 
+	animation103.pattern107,overlay,10307,50 ,1 ,-618 
+	animation103.pattern108,overlay,10308,50 ,0 ,-612 
+	animation103.pattern109,overlay,10300,50 ,1 ,-606 
+	animation103.pattern110,overlay,10301,50 ,3 ,-600 
+	animation103.pattern111,overlay,10302,50 ,6 ,-594 
+	animation103.pattern112,overlay,10303,50 ,9 ,-588 
+	animation103.pattern113,overlay,10304,50 ,11,-582 
+	animation103.pattern114,overlay,10305,50 ,12,-576 
+	animation103.pattern115,overlay,10306,50 ,11,-570 
+	animation103.pattern116,overlay,10307,50 ,9 ,-564 
+	animation103.pattern117,overlay,10308,50 ,6 ,-558 
+	animation103.pattern118,overlay,10300,50 ,3 ,-552 
+	animation103.pattern119,overlay,10301,50 ,1 ,-546 
+	animation103.pattern120,overlay,10302,50 ,0 ,-540 
+	animation103.pattern121,overlay,10303,50 ,1 ,-534 
+	animation103.pattern122,overlay,10304,50 ,3 ,-528 
+	animation103.pattern123,overlay,10305,50 ,6 ,-522 
+	animation103.pattern124,overlay,10306,50 ,9 ,-516 
+	animation103.pattern125,overlay,10307,50 ,11,-510 
+	animation103.pattern126,overlay,10308,50 ,12,-504 
+	animation103.pattern127,overlay,10300,50 ,11,-498 
+	animation103.pattern128,overlay,10301,50 ,9 ,-492 
+	animation103.pattern129,overlay,10302,50 ,6 ,-486 
+	animation103.pattern130,overlay,10303,50 ,3 ,-480 
+	animation103.pattern131,overlay,10304,50 ,1 ,-474 
+	animation103.pattern132,overlay,10305,50 ,0 ,-468 
+	animation103.pattern133,overlay,10306,50 ,1 ,-462 
+	animation103.pattern134,overlay,10307,50 ,3 ,-456 
+	animation103.pattern135,overlay,10308,50 ,6 ,-450 
+	animation103.pattern136,overlay,10300,50 ,9 ,-444 
+	animation103.pattern137,overlay,10301,50 ,11,-438 
+	animation103.pattern138,overlay,10302,50 ,12,-432 
+	animation103.pattern139,overlay,10303,50 ,11,-426 
+	animation103.pattern140,overlay,10304,50 ,9 ,-420 
+	animation103.pattern141,overlay,10305,50 ,6 ,-414 
+	animation103.pattern142,overlay,10306,50 ,3 ,-408 
+	animation103.pattern143,overlay,10307,50 ,1 ,-402 
+	animation103.pattern144,overlay,10308,50 ,0 ,-396 
+	animation103.pattern145,overlay,10300,50 ,1 ,-390 
+	animation103.pattern146,overlay,10301,50 ,3 ,-384 
+	animation103.pattern147,overlay,10302,50 ,6 ,-378 
+	animation103.pattern148,overlay,10303,50 ,9 ,-372 
+	animation103.pattern149,overlay,10304,50 ,11,-366 
+	animation103.pattern150,overlay,10305,50 ,12,-360 
+	animation103.pattern151,overlay,10306,50 ,11,-354 
+	animation103.pattern152,overlay,10307,50 ,9 ,-348 
+	animation103.pattern153,overlay,10308,50 ,6 ,-342 
+	animation103.pattern154,overlay,10300,50 ,3 ,-336 
+	animation103.pattern155,overlay,10301,50 ,1 ,-330 
+	animation103.pattern156,overlay,10302,50 ,0 ,-324 
+	animation103.pattern157,overlay,10303,50 ,1 ,-318 
+	animation103.pattern158,overlay,10304,50 ,3 ,-312 
+	animation103.pattern159,overlay,10305,50 ,6 ,-306 
+	animation103.pattern160,overlay,10306,50 ,9 ,-300 
+	animation103.pattern161,overlay,10307,50 ,11,-294 
+	animation103.pattern162,overlay,10308,50 ,12,-288 
+	animation103.pattern163,overlay,10300,50 ,11,-282 
+	animation103.pattern164,overlay,10301,50 ,9 ,-276 
+	animation103.pattern165,overlay,10302,50 ,6 ,-270 
+	animation103.pattern166,overlay,10303,50 ,3 ,-264 
+	animation103.pattern167,overlay,10304,50 ,1 ,-258 
+	animation103.pattern168,overlay,10305,50 ,0 ,-252 
+	animation103.pattern169,overlay,10306,50 ,1 ,-246 
+	animation103.pattern170,overlay,10307,50 ,3 ,-240 
+	animation103.pattern171,overlay,10308,50 ,6 ,-234 
+	animation103.pattern172,overlay,10300,50 ,9 ,-228 
+	animation103.pattern173,overlay,10301,50 ,11,-222 
+	animation103.pattern174,overlay,10302,50 ,12,-216 
+	animation103.pattern175,overlay,10303,50 ,11,-210 
+	animation103.pattern176,overlay,10304,50 ,9 ,-204 
+	animation103.pattern177,overlay,10305,50 ,6 ,-198 
+	animation103.pattern178,overlay,10306,50 ,3 ,-192 
+	animation103.pattern179,overlay,10307,50 ,1 ,-186 
+	animation103.pattern180,overlay,10308,50 ,0 ,-180 
+	animation103.pattern181,overlay,10300,50 ,1 ,-174 
+	animation103.pattern182,overlay,10301,50 ,3 ,-168 
+	animation103.pattern183,overlay,10302,50 ,6 ,-162 
+	animation103.pattern184,overlay,10303,50 ,9 ,-156 
+	animation103.pattern185,overlay,10304,50 ,11,-150 
+	animation103.pattern186,overlay,10305,50 ,12,-144 
+	animation103.pattern187,overlay,10306,50 ,11,-138 
+	animation103.pattern188,overlay,10307,50 ,9 ,-132 
+	animation103.pattern189,overlay,10308,50 ,6 ,-126 
+	animation103.pattern190,overlay,10300,50 ,3 ,-120 
+	animation103.pattern191,overlay,10301,50 ,1 ,-114 
+	animation103.pattern192,overlay,10302,50 ,0 ,-108 
+	animation103.pattern193,overlay,10303,50 ,1 ,-102 
+	animation103.pattern194,overlay,10304,50 ,3 ,-96  
+	animation103.pattern195,overlay,10305,50 ,6 ,-90  
+	animation103.pattern196,overlay,10306,50 ,9 ,-84  
+	animation103.pattern197,overlay,10307,50 ,11,-78  
+	animation103.pattern198,overlay,10308,50 ,12,-72  
+	animation103.pattern199,overlay,10300,50 ,11,-66  
+	animation103.pattern200,overlay,10301,50 ,9 ,-60  
+	animation103.pattern201,overlay,10302,50 ,6 ,-54  
+	animation103.pattern202,overlay,10303,50 ,3 ,-48  
+	animation103.pattern203,overlay,10304,50 ,1 ,-42  
+	animation103.pattern204,overlay,10305,50 ,0 ,-36  
+	animation103.pattern205,overlay,10306,50 ,1 ,-30  
+	animation103.pattern206,overlay,10307,50 ,3 ,-24  
+	animation103.pattern207,overlay,10308,50 ,6 ,-18  
+	animation103.pattern208,overlay,10300,50 ,9 ,-12  
+	animation103.pattern209,overlay,10301,50 ,11,-6   
+	animation103.pattern210,overlay,10302,50 ,11,0    ,alpha,255
+	animation103.pattern211,overlay,10302,100,11,0    ,alpha,229
+	animation103.pattern212,overlay,10302,100,11,0    ,alpha,203
+	animation103.pattern213,overlay,10302,100,11,0    ,alpha,178
+	animation103.pattern214,overlay,10302,100,11,0    ,alpha,152
+	animation103.pattern215,overlay,10302,100,11,0    ,alpha,127
+	animation103.pattern216,overlay,10302,100,11,0    ,alpha,101
+	animation103.pattern217,overlay,10302,100,11,0    ,alpha,076
+	animation103.pattern218,overlay,10302,100,11,0    ,alpha,050
+	animation103.pattern219,overlay,10302,100,11,0    ,alpha,025
+	animation103.pattern220,overlay,-1,100,0,0
+	
+	animation104.interval,never
+	animation104.pattern0  ,overlay,10400,0 ,14,-1300,alpha,000
+	animation104.pattern1  ,overlay,10401,50,9 ,-1290,alpha,025
+	animation104.pattern2  ,overlay,10402,50,5 ,-1280,alpha,050
+	animation104.pattern3  ,overlay,10403,50,2 ,-1270,alpha,076
+	animation104.pattern4  ,overlay,10404,50,0 ,-1260,alpha,101
+	animation104.pattern5  ,overlay,10405,50,2 ,-1250,alpha,127
+	animation104.pattern6  ,overlay,10406,50,5 ,-1240,alpha,152
+	animation104.pattern7  ,overlay,10407,50,9 ,-1230,alpha,178
+	animation104.pattern8  ,overlay,10400,50,14,-1220,alpha,203
+	animation104.pattern9  ,overlay,10401,50,18,-1210,alpha,229
+	animation104.pattern10 ,overlay,10402,50,21,-1200,alpha,255
+	animation104.pattern11 ,overlay,10403,50,23,-1190
+	animation104.pattern12 ,overlay,10404,50,21,-1180
+	animation104.pattern13 ,overlay,10405,50,18,-1170
+	animation104.pattern14 ,overlay,10406,50,14,-1160
+	animation104.pattern15 ,overlay,10407,50,9 ,-1150
+	animation104.pattern16 ,overlay,10400,50,5 ,-1140
+	animation104.pattern17 ,overlay,10401,50,2 ,-1130
+	animation104.pattern18 ,overlay,10402,50,0 ,-1120
+	animation104.pattern19 ,overlay,10403,50,2 ,-1110
+	animation104.pattern20 ,overlay,10404,50,5 ,-1100
+	animation104.pattern21 ,overlay,10405,50,9 ,-1090
+	animation104.pattern22 ,overlay,10406,50,14,-1080
+	animation104.pattern23 ,overlay,10407,50,18,-1070
+	animation104.pattern24 ,overlay,10400,50,21,-1060
+	animation104.pattern25 ,overlay,10401,50,23,-1050
+	animation104.pattern26 ,overlay,10402,50,21,-1040
+	animation104.pattern27 ,overlay,10403,50,18,-1030
+	animation104.pattern28 ,overlay,10404,50,14,-1020
+	animation104.pattern29 ,overlay,10405,50,9 ,-1010
+	animation104.pattern30 ,overlay,10406,50,5 ,-1000
+	animation104.pattern31 ,overlay,10407,50,2 ,-990 
+	animation104.pattern32 ,overlay,10400,50,0 ,-980 
+	animation104.pattern33 ,overlay,10401,50,2 ,-970 
+	animation104.pattern34 ,overlay,10402,50,5 ,-960 
+	animation104.pattern35 ,overlay,10403,50,9 ,-950 
+	animation104.pattern36 ,overlay,10404,50,14,-940 
+	animation104.pattern37 ,overlay,10405,50,18,-930 
+	animation104.pattern38 ,overlay,10406,50,21,-920 
+	animation104.pattern39 ,overlay,10407,50,23,-910 
+	animation104.pattern40 ,overlay,10400,50,21,-900 
+	animation104.pattern41 ,overlay,10401,50,18,-890 
+	animation104.pattern42 ,overlay,10402,50,14,-880 
+	animation104.pattern43 ,overlay,10403,50,9 ,-870 
+	animation104.pattern44 ,overlay,10404,50,5 ,-860 
+	animation104.pattern45 ,overlay,10405,50,2 ,-850 
+	animation104.pattern46 ,overlay,10406,50,0 ,-840 
+	animation104.pattern47 ,overlay,10407,50,2 ,-830 
+	animation104.pattern48 ,overlay,10400,50,5 ,-820 
+	animation104.pattern49 ,overlay,10401,50,9 ,-810 
+	animation104.pattern50 ,overlay,10402,50,14,-800 
+	animation104.pattern51 ,overlay,10403,50,18,-790 
+	animation104.pattern52 ,overlay,10404,50,21,-780 
+	animation104.pattern53 ,overlay,10405,50,23,-770 
+	animation104.pattern54 ,overlay,10406,50,21,-760 
+	animation104.pattern55 ,overlay,10407,50,18,-750 
+	animation104.pattern56 ,overlay,10400,50,14,-740 
+	animation104.pattern57 ,overlay,10401,50,9 ,-730 
+	animation104.pattern58 ,overlay,10402,50,5 ,-720 
+	animation104.pattern59 ,overlay,10403,50,2 ,-710 
+	animation104.pattern60 ,overlay,10404,50,0 ,-700 
+	animation104.pattern61 ,overlay,10405,50,2 ,-690 
+	animation104.pattern62 ,overlay,10406,50,5 ,-680 
+	animation104.pattern63 ,overlay,10407,50,9 ,-670 
+	animation104.pattern64 ,overlay,10400,50,14,-660 
+	animation104.pattern65 ,overlay,10401,50,18,-650 
+	animation104.pattern66 ,overlay,10402,50,21,-640 
+	animation104.pattern67 ,overlay,10403,50,23,-630 
+	animation104.pattern68 ,overlay,10404,50,21,-620 
+	animation104.pattern69 ,overlay,10405,50,18,-610 
+	animation104.pattern70 ,overlay,10406,50,14,-600 
+	animation104.pattern71 ,overlay,10407,50,9 ,-590 
+	animation104.pattern72 ,overlay,10400,50,5 ,-580 
+	animation104.pattern73 ,overlay,10401,50,2 ,-570 
+	animation104.pattern74 ,overlay,10402,50,0 ,-560 
+	animation104.pattern75 ,overlay,10403,50,2 ,-550 
+	animation104.pattern76 ,overlay,10404,50,5 ,-540 
+	animation104.pattern77 ,overlay,10405,50,9 ,-530 
+	animation104.pattern78 ,overlay,10406,50,14,-520 
+	animation104.pattern79 ,overlay,10407,50,18,-510 
+	animation104.pattern80 ,overlay,10400,50,21,-500 
+	animation104.pattern81 ,overlay,10401,50,23,-490 
+	animation104.pattern82 ,overlay,10402,50,21,-480 
+	animation104.pattern83 ,overlay,10403,50,18,-470 
+	animation104.pattern84 ,overlay,10404,50,14,-460 
+	animation104.pattern85 ,overlay,10405,50,9 ,-450 
+	animation104.pattern86 ,overlay,10406,50,5 ,-440 
+	animation104.pattern87 ,overlay,10407,50,2 ,-430 
+	animation104.pattern88 ,overlay,10400,50,0 ,-420 
+	animation104.pattern89 ,overlay,10401,50,2 ,-410 
+	animation104.pattern90 ,overlay,10402,50,5 ,-400 
+	animation104.pattern91 ,overlay,10403,50,9 ,-390 
+	animation104.pattern92 ,overlay,10404,50,14,-380 
+	animation104.pattern93 ,overlay,10405,50,18,-370 
+	animation104.pattern94 ,overlay,10406,50,21,-360 
+	animation104.pattern95 ,overlay,10407,50,23,-350 
+	animation104.pattern96 ,overlay,10400,50,21,-340 
+	animation104.pattern97 ,overlay,10401,50,18,-330 
+	animation104.pattern98 ,overlay,10402,50,14,-320 
+	animation104.pattern99 ,overlay,10403,50,9 ,-310 
+	animation104.pattern100,overlay,10404,50,5 ,-300 
+	animation104.pattern101,overlay,10405,50,2 ,-290 
+	animation104.pattern102,overlay,10406,50,0 ,-280 
+	animation104.pattern103,overlay,10407,50,2 ,-270 
+	animation104.pattern104,overlay,10400,50,5 ,-260 
+	animation104.pattern105,overlay,10401,50,9 ,-250 
+	animation104.pattern106,overlay,10402,50,14,-240 
+	animation104.pattern107,overlay,10403,50,18,-230 
+	animation104.pattern108,overlay,10404,50,21,-220 
+	animation104.pattern109,overlay,10405,50,23,-210 
+	animation104.pattern110,overlay,10406,50,21,-200 
+	animation104.pattern111,overlay,10407,50,18,-190 
+	animation104.pattern112,overlay,10400,50,14,-180 
+	animation104.pattern113,overlay,10401,50,9 ,-170 
+	animation104.pattern114,overlay,10402,50,5 ,-160 
+	animation104.pattern115,overlay,10403,50,2 ,-150 
+	animation104.pattern116,overlay,10404,50,0 ,-140 
+	animation104.pattern117,overlay,10405,50,2 ,-130 
+	animation104.pattern118,overlay,10406,50,5 ,-120 
+	animation104.pattern119,overlay,10407,50,9 ,-110 
+	animation104.pattern120,overlay,10400,50,14,-100 
+	animation104.pattern121,overlay,10401,50,18,-90  
+	animation104.pattern122,overlay,10402,50,21,-80  
+	animation104.pattern123,overlay,10403,50,23,-70  
+	animation104.pattern124,overlay,10404,50,21,-60  
+	animation104.pattern125,overlay,10405,50,18,-50  
+	animation104.pattern126,overlay,10406,50,14,-40  
+	animation104.pattern127,overlay,10407,50,9 ,-30  
+	animation104.pattern128,overlay,10400,50,5 ,-20  
+	animation104.pattern129,overlay,10401,50,2 ,-10  
+	animation104.pattern130,overlay,10402,50,0 ,0,alpha,255
+	animation104.pattern131,overlay,10402,100,0,0,alpha,229
+	animation104.pattern132,overlay,10402,100,0,0,alpha,203
+	animation104.pattern133,overlay,10402,100,0,0,alpha,178
+	animation104.pattern134,overlay,10402,100,0,0,alpha,152
+	animation104.pattern135,overlay,10402,100,0,0,alpha,127
+	animation104.pattern136,overlay,10402,100,0,0,alpha,101
+	animation104.pattern137,overlay,10402,100,0,0,alpha,076
+	animation104.pattern138,overlay,10402,100,0,0,alpha,050
+	animation104.pattern139,overlay,10402,100,0,0,alpha,025
+	animation104.pattern140,overlay,-1,100,0,0
+	
+	animation105.interval,never
+	animation105.pattern0  ,overlay,10507,0  ,0 ,-1260,alpha,000
+	animation105.pattern1  ,overlay,10500,50 ,1 ,-1254,alpha,025
+	animation105.pattern2  ,overlay,10501,50 ,3 ,-1248,alpha,050
+	animation105.pattern3  ,overlay,10502,50 ,6 ,-1242,alpha,076
+	animation105.pattern4  ,overlay,10503,50 ,9 ,-1236,alpha,101
+	animation105.pattern5  ,overlay,10504,50 ,11,-1230,alpha,127
+	animation105.pattern6  ,overlay,10505,50 ,12,-1224,alpha,152
+	animation105.pattern7  ,overlay,10506,50 ,11,-1218,alpha,178
+	animation105.pattern8  ,overlay,10507,50 ,9 ,-1212,alpha,203
+	animation105.pattern9  ,overlay,10500,50 ,6 ,-1206,alpha,229
+	animation105.pattern10 ,overlay,10501,50 ,3 ,-1200,alpha,255
+	animation105.pattern11 ,overlay,10502,50 ,1 ,-1194
+	animation105.pattern12 ,overlay,10503,50 ,0 ,-1188
+	animation105.pattern13 ,overlay,10504,50 ,1 ,-1182
+	animation105.pattern14 ,overlay,10505,50 ,3 ,-1176
+	animation105.pattern15 ,overlay,10506,50 ,6 ,-1170
+	animation105.pattern16 ,overlay,10507,50 ,9 ,-1164
+	animation105.pattern17 ,overlay,10500,50 ,11,-1158
+	animation105.pattern18 ,overlay,10501,50 ,12,-1152
+	animation105.pattern19 ,overlay,10502,50 ,11,-1146
+	animation105.pattern20 ,overlay,10503,50 ,9 ,-1140
+	animation105.pattern21 ,overlay,10504,50 ,6 ,-1134
+	animation105.pattern22 ,overlay,10505,50 ,3 ,-1128
+	animation105.pattern23 ,overlay,10506,50 ,1 ,-1122
+	animation105.pattern24 ,overlay,10507,50 ,0 ,-1116
+	animation105.pattern25 ,overlay,10500,50 ,1 ,-1110
+	animation105.pattern26 ,overlay,10501,50 ,3 ,-1104
+	animation105.pattern27 ,overlay,10502,50 ,6 ,-1098
+	animation105.pattern28 ,overlay,10503,50 ,9 ,-1092
+	animation105.pattern29 ,overlay,10504,50 ,11,-1086
+	animation105.pattern30 ,overlay,10505,50 ,12,-1080
+	animation105.pattern31 ,overlay,10506,50 ,11,-1074
+	animation105.pattern32 ,overlay,10507,50 ,9 ,-1068
+	animation105.pattern33 ,overlay,10500,50 ,6 ,-1062
+	animation105.pattern34 ,overlay,10501,50 ,3 ,-1056
+	animation105.pattern35 ,overlay,10502,50 ,1 ,-1050
+	animation105.pattern36 ,overlay,10503,50 ,0 ,-1044
+	animation105.pattern37 ,overlay,10504,50 ,1 ,-1038
+	animation105.pattern38 ,overlay,10505,50 ,3 ,-1032
+	animation105.pattern39 ,overlay,10506,50 ,6 ,-1026
+	animation105.pattern40 ,overlay,10507,50 ,9 ,-1020
+	animation105.pattern41 ,overlay,10500,50 ,11,-1014
+	animation105.pattern42 ,overlay,10501,50 ,12,-1008
+	animation105.pattern43 ,overlay,10502,50 ,11,-1002
+	animation105.pattern44 ,overlay,10503,50 ,9 ,-996 
+	animation105.pattern45 ,overlay,10504,50 ,6 ,-990 
+	animation105.pattern46 ,overlay,10505,50 ,3 ,-984 
+	animation105.pattern47 ,overlay,10506,50 ,1 ,-978 
+	animation105.pattern48 ,overlay,10507,50 ,0 ,-972 
+	animation105.pattern49 ,overlay,10500,50 ,1 ,-966 
+	animation105.pattern50 ,overlay,10501,50 ,3 ,-960 
+	animation105.pattern51 ,overlay,10502,50 ,6 ,-954 
+	animation105.pattern52 ,overlay,10503,50 ,9 ,-948 
+	animation105.pattern53 ,overlay,10504,50 ,11,-942 
+	animation105.pattern54 ,overlay,10505,50 ,12,-936 
+	animation105.pattern55 ,overlay,10506,50 ,11,-930 
+	animation105.pattern56 ,overlay,10507,50 ,9 ,-924 
+	animation105.pattern57 ,overlay,10500,50 ,6 ,-918 
+	animation105.pattern58 ,overlay,10501,50 ,3 ,-912 
+	animation105.pattern59 ,overlay,10502,50 ,1 ,-906 
+	animation105.pattern60 ,overlay,10503,50 ,0 ,-900 
+	animation105.pattern61 ,overlay,10504,50 ,1 ,-894 
+	animation105.pattern62 ,overlay,10505,50 ,3 ,-888 
+	animation105.pattern63 ,overlay,10506,50 ,6 ,-882 
+	animation105.pattern64 ,overlay,10507,50 ,9 ,-876 
+	animation105.pattern65 ,overlay,10500,50 ,11,-870 
+	animation105.pattern66 ,overlay,10501,50 ,12,-864 
+	animation105.pattern67 ,overlay,10502,50 ,11,-858 
+	animation105.pattern68 ,overlay,10503,50 ,9 ,-852 
+	animation105.pattern69 ,overlay,10504,50 ,6 ,-846 
+	animation105.pattern70 ,overlay,10505,50 ,3 ,-840 
+	animation105.pattern71 ,overlay,10506,50 ,1 ,-834 
+	animation105.pattern72 ,overlay,10507,50 ,0 ,-828 
+	animation105.pattern73 ,overlay,10500,50 ,1 ,-822 
+	animation105.pattern74 ,overlay,10501,50 ,3 ,-816 
+	animation105.pattern75 ,overlay,10502,50 ,6 ,-810 
+	animation105.pattern76 ,overlay,10503,50 ,9 ,-804 
+	animation105.pattern77 ,overlay,10504,50 ,11,-798 
+	animation105.pattern78 ,overlay,10505,50 ,12,-792 
+	animation105.pattern79 ,overlay,10506,50 ,11,-786 
+	animation105.pattern80 ,overlay,10507,50 ,9 ,-780 
+	animation105.pattern81 ,overlay,10500,50 ,6 ,-774 
+	animation105.pattern82 ,overlay,10501,50 ,3 ,-768 
+	animation105.pattern83 ,overlay,10502,50 ,1 ,-762 
+	animation105.pattern84 ,overlay,10503,50 ,0 ,-756 
+	animation105.pattern85 ,overlay,10504,50 ,1 ,-750 
+	animation105.pattern86 ,overlay,10505,50 ,3 ,-744 
+	animation105.pattern87 ,overlay,10506,50 ,6 ,-738 
+	animation105.pattern88 ,overlay,10507,50 ,9 ,-732 
+	animation105.pattern89 ,overlay,10500,50 ,11,-726 
+	animation105.pattern90 ,overlay,10501,50 ,12,-720 
+	animation105.pattern91 ,overlay,10502,50 ,11,-714 
+	animation105.pattern92 ,overlay,10503,50 ,9 ,-708 
+	animation105.pattern93 ,overlay,10504,50 ,6 ,-702 
+	animation105.pattern94 ,overlay,10505,50 ,3 ,-696 
+	animation105.pattern95 ,overlay,10506,50 ,1 ,-690 
+	animation105.pattern96 ,overlay,10507,50 ,0 ,-684 
+	animation105.pattern97 ,overlay,10500,50 ,1 ,-678 
+	animation105.pattern98 ,overlay,10501,50 ,3 ,-672 
+	animation105.pattern99 ,overlay,10502,50 ,6 ,-666 
+	animation105.pattern100,overlay,10503,50 ,9 ,-660 
+	animation105.pattern101,overlay,10504,50 ,11,-654 
+	animation105.pattern102,overlay,10505,50 ,12,-648 
+	animation105.pattern103,overlay,10506,50 ,11,-642 
+	animation105.pattern104,overlay,10507,50 ,9 ,-636 
+	animation105.pattern105,overlay,10500,50 ,6 ,-630 
+	animation105.pattern106,overlay,10501,50 ,3 ,-624 
+	animation105.pattern107,overlay,10502,50 ,1 ,-618 
+	animation105.pattern108,overlay,10503,50 ,0 ,-612 
+	animation105.pattern109,overlay,10504,50 ,1 ,-606 
+	animation105.pattern110,overlay,10505,50 ,3 ,-600 
+	animation105.pattern111,overlay,10506,50 ,6 ,-594 
+	animation105.pattern112,overlay,10507,50 ,9 ,-588 
+	animation105.pattern113,overlay,10500,50 ,11,-582 
+	animation105.pattern114,overlay,10501,50 ,12,-576 
+	animation105.pattern115,overlay,10502,50 ,11,-570 
+	animation105.pattern116,overlay,10503,50 ,9 ,-564 
+	animation105.pattern117,overlay,10504,50 ,6 ,-558 
+	animation105.pattern118,overlay,10505,50 ,3 ,-552 
+	animation105.pattern119,overlay,10506,50 ,1 ,-546 
+	animation105.pattern120,overlay,10507,50 ,0 ,-540 
+	animation105.pattern121,overlay,10500,50 ,1 ,-534 
+	animation105.pattern122,overlay,10501,50 ,3 ,-528 
+	animation105.pattern123,overlay,10502,50 ,6 ,-522 
+	animation105.pattern124,overlay,10503,50 ,9 ,-516 
+	animation105.pattern125,overlay,10504,50 ,11,-510 
+	animation105.pattern126,overlay,10505,50 ,12,-504 
+	animation105.pattern127,overlay,10506,50 ,11,-498 
+	animation105.pattern128,overlay,10507,50 ,9 ,-492 
+	animation105.pattern129,overlay,10500,50 ,6 ,-486 
+	animation105.pattern130,overlay,10501,50 ,3 ,-480 
+	animation105.pattern131,overlay,10502,50 ,1 ,-474 
+	animation105.pattern132,overlay,10503,50 ,0 ,-468 
+	animation105.pattern133,overlay,10504,50 ,1 ,-462 
+	animation105.pattern134,overlay,10505,50 ,3 ,-456 
+	animation105.pattern135,overlay,10506,50 ,6 ,-450 
+	animation105.pattern136,overlay,10507,50 ,9 ,-444 
+	animation105.pattern137,overlay,10500,50 ,11,-438 
+	animation105.pattern138,overlay,10501,50 ,12,-432 
+	animation105.pattern139,overlay,10502,50 ,11,-426 
+	animation105.pattern140,overlay,10503,50 ,9 ,-420 
+	animation105.pattern141,overlay,10504,50 ,6 ,-414 
+	animation105.pattern142,overlay,10505,50 ,3 ,-408 
+	animation105.pattern143,overlay,10506,50 ,1 ,-402 
+	animation105.pattern144,overlay,10507,50 ,0 ,-396 
+	animation105.pattern145,overlay,10500,50 ,1 ,-390 
+	animation105.pattern146,overlay,10501,50 ,3 ,-384 
+	animation105.pattern147,overlay,10502,50 ,6 ,-378 
+	animation105.pattern148,overlay,10503,50 ,9 ,-372 
+	animation105.pattern149,overlay,10504,50 ,11,-366 
+	animation105.pattern150,overlay,10505,50 ,12,-360 
+	animation105.pattern151,overlay,10506,50 ,11,-354 
+	animation105.pattern152,overlay,10507,50 ,9 ,-348 
+	animation105.pattern153,overlay,10500,50 ,6 ,-342 
+	animation105.pattern154,overlay,10501,50 ,3 ,-336 
+	animation105.pattern155,overlay,10502,50 ,1 ,-330 
+	animation105.pattern156,overlay,10503,50 ,0 ,-324 
+	animation105.pattern157,overlay,10504,50 ,1 ,-318 
+	animation105.pattern158,overlay,10505,50 ,3 ,-312 
+	animation105.pattern159,overlay,10506,50 ,6 ,-306 
+	animation105.pattern160,overlay,10507,50 ,9 ,-300 
+	animation105.pattern161,overlay,10500,50 ,11,-294 
+	animation105.pattern162,overlay,10501,50 ,12,-288 
+	animation105.pattern163,overlay,10502,50 ,11,-282 
+	animation105.pattern164,overlay,10503,50 ,9 ,-276 
+	animation105.pattern165,overlay,10504,50 ,6 ,-270 
+	animation105.pattern166,overlay,10505,50 ,3 ,-264 
+	animation105.pattern167,overlay,10506,50 ,1 ,-258 
+	animation105.pattern168,overlay,10507,50 ,0 ,-252 
+	animation105.pattern169,overlay,10500,50 ,1 ,-246 
+	animation105.pattern170,overlay,10501,50 ,3 ,-240 
+	animation105.pattern171,overlay,10502,50 ,6 ,-234 
+	animation105.pattern172,overlay,10503,50 ,9 ,-228 
+	animation105.pattern173,overlay,10504,50 ,11,-222 
+	animation105.pattern174,overlay,10505,50 ,12,-216 
+	animation105.pattern175,overlay,10506,50 ,11,-210 
+	animation105.pattern176,overlay,10507,50 ,9 ,-204 
+	animation105.pattern177,overlay,10500,50 ,6 ,-198 
+	animation105.pattern178,overlay,10501,50 ,3 ,-192 
+	animation105.pattern179,overlay,10502,50 ,1 ,-186 
+	animation105.pattern180,overlay,10503,50 ,0 ,-180 
+	animation105.pattern181,overlay,10504,50 ,1 ,-174 
+	animation105.pattern182,overlay,10505,50 ,3 ,-168 
+	animation105.pattern183,overlay,10506,50 ,6 ,-162 
+	animation105.pattern184,overlay,10507,50 ,9 ,-156 
+	animation105.pattern185,overlay,10500,50 ,11,-150 
+	animation105.pattern186,overlay,10501,50 ,12,-144 
+	animation105.pattern187,overlay,10502,50 ,11,-138 
+	animation105.pattern188,overlay,10503,50 ,9 ,-132 
+	animation105.pattern189,overlay,10504,50 ,6 ,-126 
+	animation105.pattern190,overlay,10505,50 ,3 ,-120 
+	animation105.pattern191,overlay,10506,50 ,1 ,-114 
+	animation105.pattern192,overlay,10507,50 ,0 ,-108 
+	animation105.pattern193,overlay,10500,50 ,1 ,-102 
+	animation105.pattern194,overlay,10501,50 ,3 ,-96  
+	animation105.pattern195,overlay,10502,50 ,6 ,-90  
+	animation105.pattern196,overlay,10503,50 ,9 ,-84  
+	animation105.pattern197,overlay,10504,50 ,11,-78  
+	animation105.pattern198,overlay,10505,50 ,12,-72  
+	animation105.pattern199,overlay,10506,50 ,11,-66  
+	animation105.pattern200,overlay,10507,50 ,9 ,-60  
+	animation105.pattern201,overlay,10500,50 ,6 ,-54  
+	animation105.pattern202,overlay,10501,50 ,3 ,-48  
+	animation105.pattern203,overlay,10502,50 ,1 ,-42  
+	animation105.pattern204,overlay,10503,50 ,0 ,-36  
+	animation105.pattern205,overlay,10504,50 ,1 ,-30  
+	animation105.pattern206,overlay,10505,50 ,3 ,-24  
+	animation105.pattern207,overlay,10506,50 ,6 ,-18  
+	animation105.pattern208,overlay,10507,50 ,9 ,-12  
+	animation105.pattern209,overlay,10500,50 ,11,-6   
+	animation105.pattern210,overlay,10501,50 ,11,0    ,alpha,255
+	animation105.pattern211,overlay,10501,100,11,0    ,alpha,229
+	animation105.pattern212,overlay,10501,100,11,0    ,alpha,203
+	animation105.pattern213,overlay,10501,100,11,0    ,alpha,178
+	animation105.pattern214,overlay,10501,100,11,0    ,alpha,152
+	animation105.pattern215,overlay,10501,100,11,0    ,alpha,127
+	animation105.pattern216,overlay,10501,100,11,0    ,alpha,101
+	animation105.pattern217,overlay,10501,100,11,0    ,alpha,076
+	animation105.pattern218,overlay,10501,100,11,0    ,alpha,050
+	animation105.pattern219,overlay,10501,100,11,0    ,alpha,025
+	animation105.pattern220,overlay,-1,100,0,0
 }
 
 //Snowdrift
